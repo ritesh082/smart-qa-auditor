@@ -1,0 +1,34 @@
+{
+  "name": "browser-agent",
+  "version": "1.0.0",
+  "description": "AI-powered browser automation agent using Playwright and MCP SDK",
+  "main": "src/index.js",
+  "scripts": {
+    "start":            "node src/index.js",
+    "dev":              "node --watch src/index.js",
+    "test:launch":      "node tests/smoke.launch.js",
+    "test:goto":        "node tests/smoke.goto.js",
+    "test:read":        "node tests/smoke.read.js",
+    "test:state":       "node tests/smoke.state.js",
+    "test:find":        "node tests/smoke.find.js",
+    "test:interaction": "node tests/smoke.interaction.js",
+    "test:all":         "npm run test:launch && npm run test:goto && npm run test:read && npm run test:state && npm run test:find && npm run test:interaction"
+  },
+  "keywords": [
+    "mcp",
+    "playwright",
+    "browser-automation",
+    "ai-agent"
+  ],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "dotenv": "^17.4.2",
+    "playwright": "^1.62.1",
+    "zod": "^4.4.3"
+  }
+}
