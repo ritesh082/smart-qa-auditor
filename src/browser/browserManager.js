@@ -528,7 +528,7 @@ async function askHuman(options = {}) {
 
   // Play system buzzer beep
   try {
-    process.stdout.write('\x07');
+    process.stderr.write('\x07');
   } catch (_) {}
 
   logger.warn(`HUMAN INTERVENTION REQUIRED — Reason: ${reason} | Question: ${question}`);

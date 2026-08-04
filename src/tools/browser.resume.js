@@ -1,6 +1,7 @@
 'use strict';
 
 const browserManager = require('../browser/browserManager');
+const { successResult, errorResult } = require('../mcp-server/response');
 
 /**
  * MCP tool: browser.resume
@@ -8,24 +9,20 @@ const browserManager = require('../browser/browserManager');
  */
 module.exports = function registerBrowserResume(server) {
   server.tool(
-    'browser.resume',
+    'browser_resume',
     'Resume browser workflow after human intervention.',
     {},
     async () => {
       if (!browserManager.isRunning()) {
-        return result({ success: false, message: 'Browser is not running.' });
+        return errorResult('Browser is not running.');
       }
       try {
         const data = await browserManager.resume();
-        return result(data);
+        return successResult(data);
       } catch (err) {
-        return result({ success: false, message: err.message });
+        return errorResult(err);
       }
     }
   );
 };
-
-function result(payload) {
-  return { content: [{ type: 'text', text: JSON.stringify(payload, null, 2) }] };
-}
 

@@ -7,7 +7,7 @@
  * Flow: goto("https://example.com") → read() → verify full snapshot structure
  */
 
-require('dotenv').config();
+require('dotenv').config({ quiet: true });
 
 const browserManager = require('../src/browser/browserManager');
 

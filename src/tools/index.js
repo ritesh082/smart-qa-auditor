@@ -1,8 +1,3 @@
-/**
- * Tool registry — imports every tool and registers it with the MCP server.
- * Add new tools here; server.js stays untouched.
- */
-
 'use strict';
 
 const registerBrowserOpen     = require('./browser.open');
@@ -16,6 +11,8 @@ const registerBrowserAskHuman = require('./browser.askHuman');
 const registerBrowserResume   = require('./browser.resume');
 const registerBrowserUpload   = require('./browser.upload');
 const registerBrowserDownload = require('./browser.download');
+const registerBrowserHealth   = require('./browser.health');
+const registerBrowserCapabilities = require('./browser.capabilities');
 
 module.exports = function registerTools(server) {
   registerBrowserOpen(server);
@@ -29,6 +26,6 @@ module.exports = function registerTools(server) {
   registerBrowserResume(server);
   registerBrowserUpload(server);
   registerBrowserDownload(server);
+  registerBrowserHealth(server);
+  registerBrowserCapabilities(server);
 };
-
-

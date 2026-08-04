@@ -2,6 +2,7 @@
 
 const { z } = require('zod');
 const browserManager = require('../browser/browserManager');
+const { successResult, errorResult } = require('../mcp-server/response');
 
 /**
  * MCP tool: browser.askHuman
@@ -10,7 +11,7 @@ const browserManager = require('../browser/browserManager');
  */
 module.exports = function registerBrowserAskHuman(server) {
   server.tool(
-    'browser.askHuman',
+    'browser_askHuman',
     'Pause browser workflow and prompt human user for assistance.',
     {
       reason: z.string().min(1).describe('Reason for human intervention'),
@@ -18,19 +19,15 @@ module.exports = function registerBrowserAskHuman(server) {
     },
     async ({ reason, question }) => {
       if (!browserManager.isRunning()) {
-        return result({ success: false, message: 'Browser is not running.' });
+        return errorResult('Browser is not running.');
       }
       try {
         const data = await browserManager.askHuman({ reason, question });
-        return result(data);
+        return successResult(data);
       } catch (err) {
-        return result({ success: false, message: err.message });
+        return errorResult(err);
       }
     }
   );
 };
-
-function result(payload) {
-  return { content: [{ type: 'text', text: JSON.stringify(payload, null, 2) }] };
-}
 

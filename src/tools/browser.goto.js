@@ -2,6 +2,7 @@
 
 const { z } = require('zod');
 const browserManager = require('../browser/browserManager');
+const { successResult, errorResult } = require('../mcp-server/response');
 
 const inputSchema = {
   url: z.string().url().refine(
@@ -16,27 +17,22 @@ const inputSchema = {
  */
 module.exports = function registerBrowserGoto(server) {
   server.tool(
-    'browser.goto',
+    'browser_goto',
     'Navigate to a URL. Launches the browser automatically if not already running.',
     inputSchema,
     async ({ url }) => {
       try {
         const { title, url: finalUrl } = await browserManager.goto(url);
 
-        return result({
+        return successResult({
           success: true,
           title,
           url:     finalUrl,
           message: 'Navigation successful.',
         });
       } catch (err) {
-        return result({ success: false, message: err.message });
+        return errorResult(err);
       }
     }
   );
 };
-
-/** Wraps a JSON payload in the MCP content envelope. */
-function result(payload) {
-  return { content: [{ type: 'text', text: JSON.stringify(payload, null, 2) }] };
-}

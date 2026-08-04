@@ -8,7 +8,7 @@
  * Verifies snapshot cache, element map lookup, all error paths.
  */
 
-require('dotenv').config();
+require('dotenv').config({ quiet: true });
 
 const path              = require('path');
 const { pathToFileURL } = require('url');

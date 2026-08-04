@@ -1,6 +1,7 @@
 'use strict';
 
 const browserManager = require('../browser/browserManager');
+const { successResult, errorResult } = require('../mcp-server/response');
 
 /**
  * MCP tool: browser.launch
@@ -8,25 +9,20 @@ const browserManager = require('../browser/browserManager');
  */
 module.exports = function registerBrowserOpen(server) {
   server.tool(
-    'browser.launch',
+    'browser_launch',
     'Launch the Chromium browser. Safe to call multiple times — reuses the existing instance.',
     async () => {
       try {
         if (browserManager.isRunning()) {
-          return result({ success: true, message: 'Browser already running.' });
+          return successResult({ success: true, message: 'Browser already running.' });
         }
 
         await browserManager.launch();
-        return result({ success: true, message: 'Browser launched successfully.' });
+        return successResult({ success: true, message: 'Browser launched successfully.' });
       } catch (err) {
-        return result({ success: false, message: err.message });
+        return errorResult(err);
       }
     }
   );
 };
-
-/** Wraps a JSON payload in the MCP content envelope. */
-function result(payload) {
-  return { content: [{ type: 'text', text: JSON.stringify(payload, null, 2) }] };
-}
 

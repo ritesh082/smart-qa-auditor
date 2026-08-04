@@ -14,7 +14,10 @@
     "test:interaction": "node tests/smoke.interaction.js",
     "test:human":       "node tests/smoke.human.js",
     "test:workflow":    "node tests/smoke.workflow.js",
-    "test:all":         "npm run test:launch && npm run test:goto && npm run test:read && npm run test:state && npm run test:find && npm run test:interaction && npm run test:human && npm run test:workflow"
+    "test:diagnostics": "node tests/smoke.diagnostics.js",
+    "test:memory":      "node tests/smoke.memory.js",
+    "test:resources":   "node tests/smoke.resources.js",
+    "test:all":         "npm run test:launch && npm run test:goto && npm run test:read && npm run test:state && npm run test:find && npm run test:interaction && npm run test:human && npm run test:workflow && npm run test:diagnostics && npm run test:memory && npm run test:resources"
   },
   "keywords": [
     "mcp",

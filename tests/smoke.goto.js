@@ -10,7 +10,7 @@
  *   4. Browser closes cleanly.
  */
 
-require('dotenv').config();
+require('dotenv').config({ quiet: true });
 
 const browserManager = require('../src/browser/browserManager');
 

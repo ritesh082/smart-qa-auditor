@@ -6,10 +6,22 @@
 ## Overall Progress
 **100%**
 
+## Dashboard
+
+```text
+Core v1.0            ████████████████████ 100% ✅
+Version 2            ████████████░░░░░░░░  60% (V2.2 Diagnostics, Memory & Resources complete)
+```
+
 ---
 
 ## Current Status
-- **Browser Agent Core v1.0 Released** (Production-ready open-source repository)
+- **Sprint V2.2 Completed**: Diagnostics Layer, Read-Only Memory Layer & MCP Resources
+  - Self-observability Diagnostics Layer (`src/diagnostics/diagnosticsManager.js`) exposing health score, status, warnings, recommendations, and capabilities.
+  - Read-Only Memory Layer (`src/memory/memoryManager.js`) aggregating runtime state without exposing Playwright internal objects.
+  - 6 Read-Only MCP Resources (`resource://state`, `resource://history`, `resource://logs`, `resource://screenshots/latest`, `resource://downloads/latest`, `resource://report/latest`).
+  - 2 New Diagnostic MCP Tools (`browser.health`, `browser.capabilities`).
+  - 3 New Smoke Test Suites (`smoke.diagnostics.js`, `smoke.memory.js`, `smoke.resources.js`).
 
 ---
 

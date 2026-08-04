@@ -7,7 +7,7 @@
  * Runs complete End-to-End Job Apply workflow using reusable WorkflowEngine.
  */
 
-require('dotenv').config();
+require('dotenv').config({ quiet: true });
 
 const fs                = require('fs');
 const path              = require('path');

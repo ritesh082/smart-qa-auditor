@@ -1,6 +1,7 @@
 'use strict';
 
 const browserManager = require('../browser/browserManager');
+const { successResult, errorResult } = require('../mcp-server/response');
 
 /**
  * MCP tool: browser.read
@@ -9,24 +10,19 @@ const browserManager = require('../browser/browserManager');
  */
 module.exports = function registerBrowserRead(server) {
   server.tool(
-    'browser.read',
+    'browser_read',
     'Read the current page. Returns a full Browser Snapshot: page info, browser state, headings, buttons (with stable IDs), inputs, links, forms, and visible deduplicated page text.',
     async () => {
       if (!browserManager.isRunning()) {
-        return result({ success: false, message: 'Browser is not running.' });
+        return errorResult('Browser is not running.');
       }
 
       try {
         const data = await browserManager.read();
-        return result({ success: true, data });
+        return successResult({ success: true, data });
       } catch (err) {
-        return result({ success: false, message: err.message });
+        return errorResult(err);
       }
     }
   );
 };
-
-/** Wraps a JSON payload in the MCP content envelope. */
-function result(payload) {
-  return { content: [{ type: 'text', text: JSON.stringify(payload, null, 2) }] };
-}

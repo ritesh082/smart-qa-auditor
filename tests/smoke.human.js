@@ -8,7 +8,7 @@
  *   goto → read → askHuman → resume → upload → download → browser close
  */
 
-require('dotenv').config();
+require('dotenv').config({ quiet: true });
 
 const fs                = require('fs');
 const path              = require('path');

@@ -11,7 +11,7 @@
  *   4. After close()  → reset to default
  */
 
-require('dotenv').config();
+require('dotenv').config({ quiet: true });
 
 const browserManager = require('../src/browser/browserManager');
 
