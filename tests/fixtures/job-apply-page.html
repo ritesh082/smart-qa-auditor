@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Senior Full Stack Engineer - TechCorp</title>
+</head>
+<body>
+  <h1>Senior Full Stack Engineer</h1>
+  <h2>TechCorp Inc.</h2>
+  <p>We are seeking a talented engineer to build cutting-edge web tools.</p>
+
+  <button id="btn-apply-now">Apply Now</button>
+
+  <div id="application-form" style="display: none; margin-top: 20px;">
+    <h2>Job Application Form</h2>
+    <form id="job-form" onsubmit="event.preventDefault(); document.getElementById('confirmation-msg').style.display='block';">
+      <p>
+        <label for="applicant-name">Full Name:</label><br>
+        <input type="text" id="applicant-name" name="fullName" placeholder="Full Name">
+      </p>
+      <p>
+        <label for="applicant-email">Email:</label><br>
+        <input type="text" id="applicant-email" name="email" placeholder="Email Address">
+      </p>
+      <p>
+        <label for="resume-input">Resume Upload:</label><br>
+        <input type="file" id="resume-input" name="resume">
+      </p>
+      <p>
+        <label for="cover-letter-input">Cover Letter:</label><br>
+        <textarea id="cover-letter-input" name="coverLetter" placeholder="Cover Letter"></textarea>
+      </p>
+      <p>
+        <button type="submit" id="btn-submit-application">Submit Application</button>
+      </p>
+    </form>
+  </div>
+
+  <div id="confirmation-msg" style="display: none; color: green; font-weight: bold; margin-top: 20px;">
+    Application Submitted Successfully!
+  </div>
+
+  <script>
+    document.getElementById('btn-apply-now').addEventListener('click', function () {
+      document.getElementById('application-form').style.display = 'block';
+      this.style.display = 'none';
+    });
+  </script>
+</body>
+</html>

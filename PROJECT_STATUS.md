@@ -1,57 +1,58 @@
-# Project Status: Browser Automation Agent
+# Project Status: Browser Agent
+
+## Version
+**Browser Agent Core v1.0**
 
 ## Overall Progress
-**80%**
+**100%**
 
 ---
 
 ## Current Status
-- **Sprint 3B**: Completed (Browser Interaction Engine)
+- **Browser Agent Core v1.0 Released** (Production-ready open-source repository)
 
 ---
 
-## Completed Features
-- **Sprint 1: Core Setup & Lifecycle**
-  - Chromium instance lifecycle management (`launch`, `getContext`, `newPage`, `close`).
-  - Observable Browser State tracking (`browserRunning`, `pageOpen`, `pageLoaded`, `currentUrl`, `currentTitle`).
-  - Safe error handling & MCP tool registration framework.
+## Completed Modules
+- **Core Browser Engine (`src/browser/browserManager.js`)**
+  - Chromium lifecycle management (`launch`, `getContext`, `newPage`, `close`).
+  - Observable Browser State tracking (`getState()`).
+  - DOM Snapshot evaluation engine (`read()`) assigning Stable Element IDs (`BTN_NNN`, `INPUT_NNN`, `LINK_NNN`, `FORM_NNN`).
+  - Fast in-memory Element Map lookup (`find()`).
+  - Interaction engine with automatic scroll into view, pre-condition validation, and transient error retries (`click`, `type`, `wait`).
+  - Strict `ValidationError` separation (validation errors are never retried).
+  - In-memory Action History log buffer with 100-entry max limit and FIFO auto-eviction (`getActionHistory()`).
+  - Human-in-the-loop Pause Engine (`askHuman`, `resume`) featuring system bell buzzer (`\x07`) and automatic screenshot capture (`screenshots/<timestamp>.png`).
+  - File transfer engine (`upload` for file inputs and `download` for page download events into `downloads/`).
 
-- **Sprint 2: Navigation & Snapshot Engine**
-  - Navigation support (`goto`) with URL validation and state updates.
-  - Page DOM read (`read`) with structured Snapshot output.
-  - Element discovery & mapping (buttons, inputs, links, forms, headings, text content).
-  - Stable Element ID generator (`BTN_NNN`, `INPUT_NNN`, `LINK_NNN`, `FORM_NNN`).
+- **MCP Server Layer (`src/tools/`, `src/mcp-server/`)**
+  - Stdio JSON-RPC MCP server (`@modelcontextprotocol/sdk`).
+  - 11 registered MCP tools: `browser.open`, `browser.goto`, `browser.read`, `browser.find`, `browser.click`, `browser.type`, `browser.wait`, `browser.askHuman`, `browser.resume`, `browser.upload`, `browser.download`.
 
-- **Sprint 3A: Element Lookup Engine**
-  - In-memory Element Map caching Playwright locators by stable ID (`find`).
-  - Validation for element visibility, enabled state, and text extraction without re-reading DOM.
+- **Workflow Subsystem (`src/workflows/`)**
+  - Reusable, platform-agnostic `WorkflowEngine` (`src/workflows/workflow.engine.js`).
+  - 12-step AI Job Application workflow (`src/workflows/jobApply.workflow.js`) with mock cover letter generator placeholder (`generateCoverLetter()`).
+  - Automated structured execution reporting saved to `workflowReport.json`.
 
-- **Sprint 3B: Browser Interaction Engine**
-  - `browser.click`: Click by stable ID, auto-scroll element into view, pre-condition validation, transient error retries (up to 2), navigation settlement wait, snapshot auto-invalidation.
-  - `browser.type`: Type into input by stable ID, auto-scroll, editable validation, clear existing text, Playwright `fill()`, transient error retry (1 attempt).
-  - `browser.wait`: Timed delay (`wait(ms)`), navigation completion (`waitForNavigation`), page load state (`waitForLoadState`).
-  - Action History: In-memory history buffer storing timestamp, action, elementId, duration, and result (max 100 entries, FIFO auto-eviction).
-  - Structured Logging & Error Handling: Detailed logging via `logger`, strict `ValidationError` separation (no retries for validation errors), structured JSON output (no raw Playwright errors thrown).
+- **Testing & Fixtures (`tests/`)**
+  - Comprehensive 8-suite smoke test pipeline (`smoke.launch.js`, `smoke.goto.js`, `smoke.read.js`, `smoke.state.js`, `smoke.find.js`, `smoke.interaction.js`, `smoke.human.js`, `smoke.workflow.js`).
+  - Local HTML test fixtures (`test-page.html`, `job-apply-page.html`).
 
----
-
-## Current Features
-- Browser interaction engine with `click`, `type`, `wait`, `find`, `read`, `goto`, `open`, action history, and structured error handling.
-
----
-
-## Pending Features
-- **Sprint 4: Advanced Workflows & Human-in-the-loop**
-  - Complex UI interaction flows (select option, checkbox, file upload, dialog handling).
-  - Human intervention triggers (`askHuman`, `resume`).
-  - End-to-end task execution & resilience polish.
+- **Documentation & Open Source Packaging**
+  - Complete technical documentation suite in `docs/` (`Architecture.md`, `BrowserManager.md`, `WorkflowEngine.md`, `MCP.md`, `Roadmap.md`, `VersionHistory.md`).
+  - Project documentation: `README.md`, `CHANGELOG.md`, `CONTRIBUTING.md`, `LICENSE` (MIT), and subsystem READMEs.
 
 ---
 
-## Next Sprint
-- **Sprint 4**: Advanced Automation & Human-in-the-Loop Operations
+## Known Limitations (v1.0 Scope)
+> [!NOTE]
+> The following capabilities are out of scope for v1.0 and are tracked for Version 2.0:
+> - **Autonomous AI Decision-Making**: v1.0 relies on deterministic DOM snapshots and declared step actions. Autonomous LLM decision loops are planned for v2.0.
+> - **Dynamic LLM Cover Letters**: Cover letter generation in v1.0 uses a structured mock template (`generateCoverLetter()`). Live LLM synthesis is planned for v2.0.
+> - **Site-Specific Adapters**: Adapters for LinkedIn, Indeed, and Naukri are planned for v2.0.
+> - **Auto CAPTCHA Solving**: CAPTCHA handling uses human pause (`askHuman()`). Auto-solving algorithms are planned for v2.0.
 
 ---
 
-## Human Intervention
-- None currently required. All Sprint 3B smoke tests and unit assertions pass autonomously.
+## Next Milestone
+- **Version 2.0**: Autonomous AI Decision Layer & Job Platform Adapters (LinkedIn, Indeed, Naukri).

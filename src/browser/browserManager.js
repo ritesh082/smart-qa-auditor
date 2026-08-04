@@ -5,6 +5,8 @@
 
 'use strict';
 
+const fs = require('fs');
+const path = require('path');
 const { chromium } = require('playwright');
 const logger = require('../utils/logger');
 
@@ -58,6 +60,9 @@ const DEFAULT_STATE = Object.freeze({
   currentTitle:       null,
   lastNavigationTime: null,
   lastReadTime:       null,
+  paused:             false,
+  pauseReason:        null,
+  pauseTime:          null,
 });
 
 let state = { ...DEFAULT_STATE };
@@ -503,6 +508,199 @@ async function waitForLoadState(loadState, options = {}) {
 }
 
 /**
+ * Pauses browser workflow and prompts human user.
+ * Captures state, URL, title, snapshot, and screenshot without destroying browser or element map.
+ * @param {{ reason: string, question: string }} options
+ */
+async function askHuman(options = {}) {
+  const t0 = Date.now();
+  if (!state.browserRunning) {
+    recordAction('askHuman', null, Date.now() - t0, 'failure');
+    throw new ValidationError('Browser is not running.');
+  }
+  if (!page || page.isClosed()) {
+    recordAction('askHuman', null, Date.now() - t0, 'failure');
+    throw new ValidationError('No page available.');
+  }
+
+  const reason = options.reason || 'Human intervention requested';
+  const question = options.question || 'Please review and press Continue.';
+
+  // Play system buzzer beep
+  try {
+    process.stdout.write('\x07');
+  } catch (_) {}
+
+  logger.warn(`HUMAN INTERVENTION REQUIRED — Reason: ${reason} | Question: ${question}`);
+
+  // Ensure screenshots directory exists
+  const screenshotsDir = path.resolve(__dirname, '../../screenshots');
+  if (!fs.existsSync(screenshotsDir)) {
+    fs.mkdirSync(screenshotsDir, { recursive: true });
+  }
+
+  const timestampStr = new Date().toISOString().replace(/[:.]/g, '-');
+  const screenshotFilename = `screenshot_${timestampStr}.png`;
+  const screenshotPath = path.join(screenshotsDir, screenshotFilename);
+
+  await page.screenshot({ path: screenshotPath, fullPage: true });
+  logger.info(`Screenshot captured and saved to ${screenshotPath}`);
+
+  state.paused = true;
+  state.pauseReason = reason;
+  state.pauseTime = new Date().toISOString();
+
+  const currentUrl = page.url();
+  const currentTitle = await page.title();
+  state.currentUrl = currentUrl;
+  state.currentTitle = currentTitle;
+
+  const elapsed = Date.now() - t0;
+  recordAction('askHuman', null, elapsed, 'success');
+
+  return {
+    success: true,
+    paused: true,
+    reason,
+    question,
+    screenshotPath,
+    currentUrl,
+    currentTitle,
+  };
+}
+
+/**
+ * Resumes paused browser workflow.
+ */
+async function resume() {
+  const t0 = Date.now();
+  if (!state.browserRunning) {
+    recordAction('resume', null, Date.now() - t0, 'failure');
+    throw new ValidationError('Browser is not running.');
+  }
+  if (!page || page.isClosed()) {
+    recordAction('resume', null, Date.now() - t0, 'failure');
+    throw new ValidationError('No page available.');
+  }
+
+  state.paused = false;
+  state.pauseReason = null;
+  state.pauseTime = null;
+
+  logger.info('Workflow resumed from human pause.');
+  const elapsed = Date.now() - t0;
+  recordAction('resume', null, elapsed, 'success');
+
+  return {
+    success: true,
+    paused: false,
+    message: 'Workflow resumed.',
+  };
+}
+
+/**
+ * Uploads a file to an <input type="file"> element by stable ID.
+ * @param {string} id
+ * @param {string} filePath
+ */
+async function upload(id, filePath) {
+  const t0 = Date.now();
+  if (!state.browserRunning) {
+    recordAction('upload', id, Date.now() - t0, 'failure');
+    throw new ValidationError('Browser is not running.');
+  }
+  if (!page || page.isClosed()) {
+    recordAction('upload', id, Date.now() - t0, 'failure');
+    throw new ValidationError('No page available.');
+  }
+  if (!snapshot) {
+    recordAction('upload', id, Date.now() - t0, 'failure');
+    throw new ValidationError('No snapshot available. Call browser.read() first.');
+  }
+
+  const entry = elementMap.get(id);
+  if (!entry) {
+    recordAction('upload', id, Date.now() - t0, 'failure');
+    throw new ValidationError(`Element "${id}" not found in snapshot.`);
+  }
+
+  if (!fs.existsSync(filePath)) {
+    recordAction('upload', id, Date.now() - t0, 'failure');
+    throw new ValidationError(`File not found at path "${filePath}".`);
+  }
+
+  const locator = entry.locator;
+  await locator.scrollIntoViewIfNeeded().catch(() => {});
+  await locator.setInputFiles(filePath);
+
+  const elapsed = Date.now() - t0;
+  logger.info(`upload(${id}) file "${filePath}" complete in ${elapsed}ms`);
+  recordAction('upload', id, elapsed, 'success');
+
+  return {
+    success: true,
+    id,
+    filePath,
+    message: 'File uploaded.',
+  };
+}
+
+/**
+ * Waits for a file download and saves it into the downloads/ directory.
+ * @param {Function | { trigger?: Function, timeout?: number }} triggerFnOrOptions
+ */
+async function download(triggerFnOrOptions = {}) {
+  const t0 = Date.now();
+  if (!state.browserRunning) {
+    recordAction('download', null, Date.now() - t0, 'failure');
+    throw new ValidationError('Browser is not running.');
+  }
+  if (!page || page.isClosed()) {
+    recordAction('download', null, Date.now() - t0, 'failure');
+    throw new ValidationError('No page available.');
+  }
+
+  let options = {};
+  let triggerFn = null;
+  if (typeof triggerFnOrOptions === 'function') {
+    triggerFn = triggerFnOrOptions;
+  } else if (typeof triggerFnOrOptions === 'object' && triggerFnOrOptions !== null) {
+    options = triggerFnOrOptions;
+    if (typeof options.trigger === 'function') {
+      triggerFn = options.trigger;
+    }
+  }
+
+  const downloadsDir = path.resolve(__dirname, '../../downloads');
+  if (!fs.existsSync(downloadsDir)) {
+    fs.mkdirSync(downloadsDir, { recursive: true });
+  }
+
+  const downloadPromise = page.waitForEvent('download', { timeout: options.timeout || 30000 });
+
+  if (triggerFn) {
+    await triggerFn();
+  }
+
+  const dl = await downloadPromise;
+  const filename = dl.suggestedFilename();
+  const savePath = path.join(downloadsDir, filename);
+  await dl.saveAs(savePath);
+
+  const stats = fs.statSync(savePath);
+  const elapsed = Date.now() - t0;
+
+  logger.info(`download complete — file: "${filename}" saved to ${savePath} (${stats.size} bytes) in ${elapsed}ms`);
+  recordAction('download', null, elapsed, 'success');
+
+  return {
+    filename,
+    path: savePath,
+    size: stats.size,
+  };
+}
+
+/**
  * Closes the browser and resets all internal state.
  */
 async function close() {
@@ -525,5 +723,6 @@ module.exports = {
   launch, getContext, newPage,
   goto, read, find, click, type, wait,
   waitForNavigation, waitForLoadState,
+  askHuman, resume, upload, download,
   close,
 };

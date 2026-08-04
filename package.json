@@ -12,16 +12,27 @@
     "test:state":       "node tests/smoke.state.js",
     "test:find":        "node tests/smoke.find.js",
     "test:interaction": "node tests/smoke.interaction.js",
-    "test:all":         "npm run test:launch && npm run test:goto && npm run test:read && npm run test:state && npm run test:find && npm run test:interaction"
+    "test:human":       "node tests/smoke.human.js",
+    "test:workflow":    "node tests/smoke.workflow.js",
+    "test:all":         "npm run test:launch && npm run test:goto && npm run test:read && npm run test:state && npm run test:find && npm run test:interaction && npm run test:human && npm run test:workflow"
   },
   "keywords": [
     "mcp",
     "playwright",
     "browser-automation",
-    "ai-agent"
+    "ai-agent",
+    "workflow-engine"
   ],
-  "author": "",
-  "license": "ISC",
+  "author": "Browser Agent Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ritesh082/paywrite-browser-agent.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ritesh082/paywrite-browser-agent/issues"
+  },
+  "homepage": "https://github.com/ritesh082/paywrite-browser-agent#readme",
   "engines": {
     "node": ">=18"
   },

@@ -1,0 +1,27 @@
+{
+  "workflow": "AI Job Apply Workflow",
+  "status": "COMPLETED",
+  "stepsCompleted": [
+    "1. Open Job URL",
+    "2. Read Page",
+    "3. Detect and Click Apply Button",
+    "4. Read Application Form",
+    "5. Fill Fields",
+    "6. Resume Upload",
+    "7. Generate Cover Letter",
+    "8. Fill Cover Letter",
+    "9. Review Page",
+    "10. Human Verification",
+    "11. Submit Application",
+    "12. Wait for Completion"
+  ],
+  "failedStep": null,
+  "humanIntervention": {
+    "triggered": true,
+    "reason": "Human verification required for job application",
+    "question": "Please review details and click Continue to proceed.",
+    "screenshotPath": "D:\\browser-agent\\screenshots\\screenshot_2026-08-04T05-44-26-283Z.png"
+  },
+  "duration": 2142,
+  "timestamp": "2026-08-04T05:44:27.145Z"
+}
