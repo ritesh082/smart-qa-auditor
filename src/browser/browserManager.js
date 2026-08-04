@@ -13,6 +13,31 @@ let context    = null;
 let page       = null;      // single active page shared across tools
 let snapshot   = null;      // latest Browser Snapshot from read()
 let elementMap = new Map(); // stable ID → { type, locator, text? }
+const actionHistory = [];   // in-memory action log (max 100)
+
+class ValidationError extends Error {
+  constructor(message) {
+    super(message);
+    this.name = 'ValidationError';
+  }
+}
+
+function recordAction(action, elementId, duration, result) {
+  actionHistory.push({
+    timestamp: new Date().toISOString(),
+    action,
+    elementId: elementId || null,
+    duration,
+    result,
+  });
+  if (actionHistory.length > 100) {
+    actionHistory.shift();
+  }
+}
+
+function getActionHistory() {
+  return [...actionHistory];
+}
 
 // Base selectors — must match page.evaluate() queries in read()
 const SELECTORS = {
@@ -267,7 +292,7 @@ async function find(id) {
 
 /**
  * Clicks an element by stable ID.
- * Validates visibility and enabled state, scrolls into view, clicks,
+ * Validates visibility and enabled state, scrolls into view, clicks with retry up to 2 times,
  * then waits for any navigation to settle.
  * Invalidates snapshot after click (DOM may have changed).
  * @param {string} id
@@ -275,31 +300,80 @@ async function find(id) {
  */
 async function click(id) {
   const t0 = Date.now();
-  if (!snapshot)         throw new Error('No snapshot available. Call browser.read() first.');
+  if (!state.browserRunning) {
+    recordAction('click', id, Date.now() - t0, 'failure');
+    throw new ValidationError('Browser is not running.');
+  }
+  if (!page || page.isClosed()) {
+    recordAction('click', id, Date.now() - t0, 'failure');
+    throw new ValidationError('No page available.');
+  }
+  if (!snapshot) {
+    recordAction('click', id, Date.now() - t0, 'failure');
+    throw new ValidationError('No snapshot available. Call browser.read() first.');
+  }
   const entry = elementMap.get(id);
-  if (!entry)            throw new Error(`Element "${id}" not found in snapshot.`);
+  if (!entry) {
+    recordAction('click', id, Date.now() - t0, 'failure');
+    throw new ValidationError(`Element "${id}" not found in snapshot.`);
+  }
 
   const locator = entry.locator;
-  const [isVis, isEn] = await Promise.all([locator.isVisible(), locator.isEnabled()]);
-  if (!isVis) throw new Error(`Element "${id}" is not visible.`);
-  if (!isEn)  throw new Error(`Element "${id}" is disabled.`);
+  const [isVis, isEn] = await Promise.all([
+    locator.isVisible().catch(() => false),
+    locator.isEnabled().catch(() => false),
+  ]);
 
-  await locator.scrollIntoViewIfNeeded();
-  await locator.click();
-  await page.waitForLoadState('load', { timeout: 5000 }).catch(() => {});
+  if (!isVis) {
+    recordAction('click', id, Date.now() - t0, 'failure');
+    throw new ValidationError(`Element "${id}" is not visible.`);
+  }
+  if (!isEn) {
+    recordAction('click', id, Date.now() - t0, 'failure');
+    throw new ValidationError(`Element "${id}" is disabled.`);
+  }
 
-  const url   = page.url();
-  const title = await page.title();
-  state.currentUrl   = url;
-  state.currentTitle = title;
+  let attempt = 0;
+  const maxRetries = 2;
+  let lastError = null;
 
-  // Invalidate snapshot — DOM may have changed
-  snapshot = null;
-  elementMap.clear();
+  while (attempt <= maxRetries) {
+    try {
+      if (attempt > 0) {
+        logger.warn(`Retrying click(${id}), attempt ${attempt} of ${maxRetries}`);
+      }
+      await locator.scrollIntoViewIfNeeded();
+      await locator.click();
+      await page.waitForLoadState('load', { timeout: 5000 }).catch(() => {});
+
+      const url   = page.url();
+      const title = await page.title();
+      state.currentUrl   = url;
+      state.currentTitle = title;
+
+      // Invalidate snapshot — DOM may have changed
+      snapshot = null;
+      elementMap.clear();
+
+      const elapsed = Date.now() - t0;
+      logger.info(`click(${id}) done in ${elapsed}ms — url: ${url}${attempt > 0 ? ` (retries: ${attempt})` : ''}`);
+      recordAction('click', id, elapsed, 'success');
+      return { id, url, title };
+    } catch (err) {
+      lastError = err;
+      if (err instanceof ValidationError) {
+        break;
+      }
+      attempt++;
+      if (attempt > maxRetries) {
+        logger.error(`click(${id}) failed after ${maxRetries} retries: ${err.message}`);
+      }
+    }
+  }
 
   const elapsed = Date.now() - t0;
-  logger.info(`click(${id}) done in ${elapsed}ms — url: ${url}`);
-  return { id, url, title };
+  recordAction('click', id, elapsed, 'failure');
+  throw lastError;
 }
 
 /**
@@ -310,21 +384,74 @@ async function click(id) {
  */
 async function type(id, text) {
   const t0 = Date.now();
-  if (!snapshot)         throw new Error('No snapshot available. Call browser.read() first.');
+  if (!state.browserRunning) {
+    recordAction('type', id, Date.now() - t0, 'failure');
+    throw new ValidationError('Browser is not running.');
+  }
+  if (!page || page.isClosed()) {
+    recordAction('type', id, Date.now() - t0, 'failure');
+    throw new ValidationError('No page available.');
+  }
+  if (!snapshot) {
+    recordAction('type', id, Date.now() - t0, 'failure');
+    throw new ValidationError('No snapshot available. Call browser.read() first.');
+  }
   const entry = elementMap.get(id);
-  if (!entry)            throw new Error(`Element "${id}" not found in snapshot.`);
-  if (entry.type !== 'input') throw new Error(`Element "${id}" is not a typeable input.`);
+  if (!entry) {
+    recordAction('type', id, Date.now() - t0, 'failure');
+    throw new ValidationError(`Element "${id}" not found in snapshot.`);
+  }
+  if (entry.type !== 'input') {
+    recordAction('type', id, Date.now() - t0, 'failure');
+    throw new ValidationError(`Element "${id}" is not a typeable input.`);
+  }
 
   const locator = entry.locator;
-  const [isVis, isEd] = await Promise.all([locator.isVisible(), locator.isEditable()]);
-  if (!isVis) throw new Error(`Element "${id}" is not visible.`);
-  if (!isEd)  throw new Error(`Element "${id}" is not editable.`);
+  const [isVis, isEd] = await Promise.all([
+    locator.isVisible().catch(() => false),
+    locator.isEditable().catch(() => false),
+  ]);
 
-  await locator.fill(text); // fill() clears then types
+  if (!isVis) {
+    recordAction('type', id, Date.now() - t0, 'failure');
+    throw new ValidationError(`Element "${id}" is not visible.`);
+  }
+  if (!isEd) {
+    recordAction('type', id, Date.now() - t0, 'failure');
+    throw new ValidationError(`Element "${id}" is not editable.`);
+  }
+
+  let attempt = 0;
+  const maxRetries = 1;
+  let lastError = null;
+
+  while (attempt <= maxRetries) {
+    try {
+      if (attempt > 0) {
+        logger.warn(`Retrying type(${id}), attempt ${attempt} of ${maxRetries}`);
+      }
+      await locator.scrollIntoViewIfNeeded();
+      await locator.fill(text); // fill() clears existing value then types
+
+      const elapsed = Date.now() - t0;
+      logger.info(`type(${id}) done in ${elapsed}ms${attempt > 0 ? ` (retries: ${attempt})` : ''}`);
+      recordAction('type', id, elapsed, 'success');
+      return { id, text };
+    } catch (err) {
+      lastError = err;
+      if (err instanceof ValidationError) {
+        break;
+      }
+      attempt++;
+      if (attempt > maxRetries) {
+        logger.error(`type(${id}) failed after ${maxRetries} retry: ${err.message}`);
+      }
+    }
+  }
 
   const elapsed = Date.now() - t0;
-  logger.info(`type(${id}) done in ${elapsed}ms`);
-  return { id, text };
+  recordAction('type', id, elapsed, 'failure');
+  throw lastError;
 }
 
 /**
@@ -334,22 +461,45 @@ async function type(id, text) {
  */
 async function wait(options = {}) {
   const t0 = Date.now();
-  if (!page || page.isClosed()) throw new Error('No page available.');
-
-  if (typeof options.ms === 'number') {
-    await page.waitForTimeout(options.ms);
-    logger.info(`Waited ${options.ms}ms`);
-  } else if (options.navigation) {
-    await page.waitForLoadState('load', { timeout: options.timeout || 10000 });
-    logger.info('Waited for navigation/load');
-  } else if (options.loadState) {
-    await page.waitForLoadState(options.loadState, { timeout: options.timeout || 10000 });
-    logger.info(`Waited for loadState: ${options.loadState}`);
+  if (!state.browserRunning) {
+    recordAction('wait', null, Date.now() - t0, 'failure');
+    throw new ValidationError('Browser is not running.');
+  }
+  if (!page || page.isClosed()) {
+    recordAction('wait', null, Date.now() - t0, 'failure');
+    throw new ValidationError('No page available.');
   }
 
-  const elapsed = Date.now() - t0;
-  logger.info(`wait() complete in ${elapsed}ms`);
-  return { elapsed };
+  try {
+    if (typeof options.ms === 'number') {
+      await page.waitForTimeout(options.ms);
+      logger.info(`Waited ${options.ms}ms`);
+    } else if (options.navigation) {
+      await page.waitForLoadState('load', { timeout: options.timeout || 10000 });
+      logger.info('Waited for navigation/load');
+    } else if (options.loadState) {
+      await page.waitForLoadState(options.loadState, { timeout: options.timeout || 10000 });
+      logger.info(`Waited for loadState: ${options.loadState}`);
+    }
+
+    const elapsed = Date.now() - t0;
+    logger.info(`wait() complete in ${elapsed}ms`);
+    recordAction('wait', null, elapsed, 'success');
+    return { elapsed };
+  } catch (err) {
+    const elapsed = Date.now() - t0;
+    logger.error(`wait() failed in ${elapsed}ms: ${err.message}`);
+    recordAction('wait', null, elapsed, 'failure');
+    throw err;
+  }
+}
+
+async function waitForNavigation(options = {}) {
+  return wait({ navigation: true, ...options });
+}
+
+async function waitForLoadState(loadState, options = {}) {
+  return wait({ loadState, ...options });
 }
 
 /**
@@ -363,14 +513,17 @@ async function close() {
     page       = null;
     snapshot   = null;
     elementMap.clear();
+    actionHistory.length = 0;
     state = { ...DEFAULT_STATE };
     logger.info('Browser closed');
   }
 }
 
 module.exports = {
-  isRunning, getState,
+  ValidationError,
+  isRunning, getState, getActionHistory,
   launch, getContext, newPage,
   goto, read, find, click, type, wait,
+  waitForNavigation, waitForLoadState,
   close,
 };
