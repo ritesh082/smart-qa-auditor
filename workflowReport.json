@@ -1,27 +1,102 @@
 {
-  "workflow": "AI Job Apply Workflow",
+  "goal": "Apply for Software Candidate Role",
   "status": "COMPLETED",
-  "stepsCompleted": [
-    "1. Open Job URL",
-    "2. Read Page",
-    "3. Detect and Click Apply Button",
-    "4. Read Application Form",
-    "5. Fill Fields",
-    "6. Resume Upload",
-    "7. Generate Cover Letter",
-    "8. Fill Cover Letter",
-    "9. Review Page",
-    "10. Human Verification",
-    "11. Submit Application",
-    "12. Wait for Completion"
-  ],
-  "failedStep": null,
-  "humanIntervention": {
-    "triggered": true,
-    "reason": "Human verification required for job application",
-    "question": "Please review details and click Continue to proceed.",
-    "screenshotPath": "D:\\browser-agent\\screenshots\\screenshot_2026-08-04T10-27-19-304Z.png"
+  "plan": {
+    "goal": "Apply for Software Candidate Role",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "name": "Navigate & Open Page",
+        "description": "Ensure application page is loaded",
+        "status": "COMPLETED",
+        "error": null
+      },
+      {
+        "stepNumber": 2,
+        "name": "Fill Personal Details",
+        "description": "Complete name, email, phone input fields",
+        "status": "COMPLETED",
+        "error": null
+      },
+      {
+        "stepNumber": 3,
+        "name": "Upload Resume",
+        "description": "Attach resume file to file input",
+        "status": "COMPLETED",
+        "error": null
+      },
+      {
+        "stepNumber": 4,
+        "name": "Answer Screening Questions",
+        "description": "Complete additional form questions",
+        "status": "COMPLETED",
+        "error": null
+      },
+      {
+        "stepNumber": 5,
+        "name": "Submit Application",
+        "description": "Click final submit button and confirm",
+        "status": "COMPLETED",
+        "error": null
+      }
+    ],
+    "createdAt": "2026-08-07T12:17:04.419Z"
   },
-  "duration": 1549,
-  "timestamp": "2026-08-04T10:27:19.966Z"
+  "summary": {
+    "goal": "Apply for Software Candidate Role",
+    "totalSteps": 5,
+    "completedStepsCount": 5,
+    "pendingStepsCount": 0,
+    "isFinished": true
+  },
+  "memory": {
+    "visitedPagesCount": 1,
+    "visitedPages": [
+      {
+        "url": "file:///D:/browser-agent/tests/fixtures/mock-job-site.html",
+        "title": "Target Page",
+        "visitedAt": "2026-08-07T12:17:04.399Z"
+      }
+    ],
+    "filledFieldsCount": 4,
+    "filledFields": [
+      {
+        "elementId": "INPUT_001",
+        "label": "",
+        "value": "Test Data",
+        "timestamp": "2026-08-07T12:17:04.555Z"
+      },
+      {
+        "elementId": "INPUT_002",
+        "label": "",
+        "value": "Test Data",
+        "timestamp": "2026-08-07T12:17:04.600Z"
+      },
+      {
+        "elementId": "INPUT_003",
+        "label": "",
+        "value": "Test Data",
+        "timestamp": "2026-08-07T12:17:04.649Z"
+      },
+      {
+        "elementId": "INPUT_004",
+        "label": "",
+        "value": "D:\\browser-agent\\tests\\fixtures\\integration_sample_resume.pdf",
+        "timestamp": "2026-08-07T12:17:04.705Z"
+      }
+    ],
+    "completedStepsCount": 5,
+    "completedSteps": [
+      "Navigate & Open Page",
+      "Fill Personal Details",
+      "Upload Resume",
+      "Answer Screening Questions",
+      "Submit Application"
+    ],
+    "totalErrorsCount": 0,
+    "errors": [],
+    "startTime": "2026-08-07T12:17:03.558Z"
+  },
+  "duration": 1387,
+  "timestamp": "2026-08-07T12:17:04.944Z"
 }

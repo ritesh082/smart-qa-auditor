@@ -13,6 +13,16 @@ const registerBrowserUpload   = require('./browser.upload');
 const registerBrowserDownload = require('./browser.download');
 const registerBrowserHealth   = require('./browser.health');
 const registerBrowserCapabilities = require('./browser.capabilities');
+const registerBrowserIntervention = require('./browser.intervention');
+const registerBrowserTracing      = require('./browser.tracing');
+const registerBrowserStorage      = require('./browser.storage');
+const registerBrowserVideo        = require('./browser.video');
+const registerBrowserAttributes   = require('./browser.attributes');
+const registerBrowserCode         = require('./browser.code');
+const registerBrowserRecovery     = require('./browser.recovery');
+const registerBrowserAssert       = require('./browser.assert');
+const registerBrowserEvidence     = require('./browser.evidence');
+const registerBrowserAiProvider   = require('./browser.aiProvider');
 
 module.exports = function registerTools(server) {
   registerBrowserOpen(server);
@@ -28,4 +38,14 @@ module.exports = function registerTools(server) {
   registerBrowserDownload(server);
   registerBrowserHealth(server);
   registerBrowserCapabilities(server);
+  registerBrowserIntervention(server);
+  registerBrowserTracing(server);
+  registerBrowserStorage(server);
+  registerBrowserVideo(server);
+  registerBrowserAttributes(server);
+  registerBrowserCode(server);
+  registerBrowserRecovery(server);
+  registerBrowserAssert(server);
+  registerBrowserEvidence(server);
+  registerBrowserAiProvider(server);
 };

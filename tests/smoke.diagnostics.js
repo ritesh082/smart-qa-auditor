@@ -35,12 +35,16 @@ async function runDiagnosticsSmokeTest() {
   const caps = diagnosticsManager.getCapabilities();
   assert.strictEqual(caps.agentVersion, '1.0.0', 'agentVersion is 1.0.0');
   assert.strictEqual(typeof caps.nodeVersion, 'string', 'nodeVersion is string');
+  assert.strictEqual(caps.supportsVisibleMode, true, 'supportsVisibleMode is true');
+  assert.strictEqual(caps.supportsHeadlessMode, true, 'supportsHeadlessMode is true');
+  assert.strictEqual(typeof caps.currentBrowserMode, 'string', 'currentBrowserMode is string');
+  assert.ok(['visible', 'headless'].includes(caps.currentBrowserMode), 'currentBrowserMode is valid mode');
   assert.ok(Array.isArray(caps.availableTools), 'availableTools is array');
   assert.ok(caps.availableTools.includes('browser_health'), 'includes browser_health tool');
   assert.ok(caps.availableTools.includes('browser_capabilities'), 'includes browser_capabilities tool');
   assert.ok(Array.isArray(caps.supportedResources), 'supportedResources is array');
   assert.ok(caps.supportedResources.includes('resource://state'), 'includes resource://state');
-  console.log('  ✓ capabilities verified (tools count:', caps.availableTools.length, ')');
+  console.log('  ✓ capabilities verified (mode:', caps.currentBrowserMode, '| tools count:', caps.availableTools.length, ')');
 
   // [4] Cleanup
   await browserManager.close();

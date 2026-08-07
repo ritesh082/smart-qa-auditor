@@ -9,6 +9,7 @@
 const fs = require('fs');
 const path = require('path');
 const browserManager = require('../browser/browserManager');
+const aiOrchestrator = require('../providers/aiOrchestrator');
 const logger = require('../utils/logger');
 
 /**
@@ -96,6 +97,8 @@ async function executeWorkflow(workflowName, steps = [], initialContext = {}) {
         error: err.message,
       };
       logger.error(`[Workflow: ${workflowName}] Step ${stepIndex} failed: ${err.message}`);
+      await browserManager.collectEvidence({ trigger: 'workflow_failure', workflowStep: step.name }).catch(() => {});
+      await aiOrchestrator.analyzeFailure({ workflow: workflowName, failedStep }).catch(() => {});
       break;
     }
   }
@@ -113,12 +116,43 @@ async function executeWorkflow(workflowName, steps = [], initialContext = {}) {
     humanIntervention.screenshotPath = context.humanIntervention?.screenshotPath || humanIntervention.screenshotPath || null;
   }
 
+  const recoveredSteps = history.filter(h => h.recovered || h.category === 'RECOVERED').length;
+  const retrySuccessCount = history.filter(h => h.category === 'RETRY_SUCCESS' || h.retryCount > 0).length;
+  const timingIssuesCount = history.filter(h => h.category === 'TEMPORARY_TIMING_ISSUE').length;
+
+  const browserState = browserManager.getState();
+  const traceInfo = browserState.currentTrace || browserState.lastTrace || null;
+  const storageStateInfo = browserState.lastStorageState || null;
+  const videoInfo = browserState.currentVideo || browserState.lastVideo || null;
+  const inspectedElementInfo = browserState.lastInspectedElement || null;
+  const codeExecutionInfo = browserState.lastCodeExecution || null;
+  const selfHealingLocatorInfo = browserState.lastRecoveredLocator || null;
+  const assertionsInfo = browserState.assertionStatistics ? {
+    statistics: browserState.assertionStatistics,
+    lastAssertion: browserState.lastAssertion || null,
+  } : null;
+  const evidenceInfo = browserState.lastEvidence || null;
+
   const report = {
     workflow: workflowName,
     status,
     stepsCompleted,
     failedStep,
     humanIntervention,
+    executionReliability: {
+      recoveredSteps,
+      retrySuccessCount,
+      timingIssuesCount,
+      totalActions: history.length,
+    },
+    trace: traceInfo,
+    storageState: storageStateInfo,
+    video: videoInfo,
+    inspectedElement: inspectedElementInfo,
+    codeExecution: codeExecutionInfo,
+    selfHealingLocator: selfHealingLocatorInfo,
+    assertions: assertionsInfo,
+    evidence: evidenceInfo,
     duration,
     timestamp: new Date().toISOString(),
   };

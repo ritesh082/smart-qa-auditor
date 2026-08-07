@@ -1,4 +1,30 @@
+# Dependencies
 node_modules/
+
+# Logs & Runtime Outputs
 logs/
-screenshots/
+*.log
+stderr.txt
+stdout.txt
+
+# Environment Variables
 .env
+.env.local
+
+# Test Evidence & Output Artifacts
+evidence/
+screenshots/
+downloads/
+traces/
+videos/
+storage/
+coverage/
+
+# Scratch & Temporary Files
+scratch/
+tmp/
+*.tmp
+
+# Operating System Files
+.DS_Store
+Thumbs.db

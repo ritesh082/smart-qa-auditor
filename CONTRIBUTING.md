@@ -1,62 +1,57 @@
-# Contributing Guidelines
+# Contributing Guide — Personal AI Browser QA Agent
 
-Thank you for your interest in contributing to **Browser Agent Core**! We welcome contributions, bug reports, and feature requests.
-
----
-
-## Coding Rules & Principles
-
-1. **Strict Playwright Encapsulation**:
-   - Playwright instances (`Browser`, `BrowserContext`, `Page`, `Locator`) MUST stay strictly inside `src/browser/browserManager.js`.
-   - Never import Playwright directly in `src/tools/` or `src/workflows/`.
-
-2. **One Responsibility Per File**:
-   - Each MCP tool resides in its own file (`src/tools/browser.<action>.js`).
-   - Keep helper modules focused and decoupled.
-
-3. **No Unnecessary Refactoring**:
-   - Preserve existing public API signatures and behavior.
-   - Do not refactor unrelated files when fixing a specific bug or adding a test.
-
-4. **Error Handling & Validation**:
-   - Differentiate between validation errors (`ValidationError`) and transient execution errors.
-   - Never retry validation errors (missing elements, disabled inputs).
-   - MCP tools should return structured JSON payloads instead of throwing raw unhandled exceptions.
+Thank you for your interest in contributing to the **Personal AI Browser QA Agent**!
 
 ---
 
-## Folder & Naming Conventions
+## 📐 Architecture Principles & Code Standards
 
-- **Module Files**: `camelCase.js` (e.g. `browserManager.js`, `workflow.engine.js`).
-- **MCP Tool Files**: `browser.<action>.js` (e.g. `browser.click.js`).
-- **Smoke Tests**: `tests/smoke.<feature>.js` (e.g. `smoke.workflow.js`).
-- **Fixtures**: `tests/fixtures/<name>.html`.
+1. **Strict Decoupling & Encapsulation**:
+   - `BrowserManager` must **never** expose internal Playwright `Page` or `Context` handles.
+   - Provider details (SDKs, API keys, JSON mode flags) must remain strictly contained within their respective provider files.
+   - `Workflow Engine` communicates strictly with `AIOrchestrator`.
 
----
+2. **Error Safety & Non-Throwing Invariants**:
+   - Evidence collection, assertion execution, and diagnostic reporting must **never** throw unhandled exceptions.
+   - Return normalized result envelopes (`{ success, provider, operation, data, error }`).
 
-## Git Workflow & Commit Format
-
-We follow conventional commit format:
-
-- `feat(scope): ...` for new features
-- `fix(scope): ...` for bug fixes
-- `docs(scope): ...` for documentation changes
-- `test(scope): ...` for test additions or updates
-- `chore(scope): ...` for maintenance tasks
-
-### Example
-```text
-feat(sprint-5): implement reusable Workflow Engine and AI Job Apply Workflow
-```
+3. **Memory & Resource Caps**:
+   - Always bound in-memory arrays (history, evidence, routing logs) at **100 entries**.
 
 ---
 
-## Testing Requirements
+## 🧪 Testing Requirements
 
-Before opening a pull request, verify that all smoke tests pass cleanly:
+Before submitting any code changes, ensure all regression test suites pass:
 
 ```bash
+# Run all 29 regression smoke tests
 npm run test:all
 ```
 
-All 8 smoke test suites must pass without errors.
+When adding a new feature or tool:
+- Include a dedicated smoke test under `tests/smoke.<feature>.js`.
+- Add the test script to `package.json` and append it to the `test:all` execution chain.
+
+---
+
+## 🌿 Branching Strategy & Workflow
+
+1. Fork the repository and create a feature branch from `main`:
+   ```bash
+   git checkout -b feature/my-new-feature
+   ```
+2. Make clean, modular commits following conventional commit guidelines:
+   - `feat: add new assertion condition`
+   - `fix: handle edge case in locator recovery`
+   - `docs: update API reference for new tool`
+3. Push to your fork and submit a Pull Request (PR) against `main`.
+
+---
+
+## 📝 Pull Request Checklist
+
+- [ ] All 29 regression tests pass locally (`npm run test:all`).
+- [ ] Code follows project ESLint and formatting standards.
+- [ ] Documentation is updated in relevant `.md` files.
+- [ ] PR description clearly explains the motivation and technical changes.
