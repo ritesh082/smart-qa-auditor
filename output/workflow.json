@@ -1,0 +1,232 @@
+{
+  "websiteUrl": "https://example.com/",
+  "totalPagesAudited": 8,
+  "workflowNodes": [
+    {
+      "url": "https://example.com/",
+      "role": "ENTRY",
+      "label": "ENTRY Page (https://example.com/)"
+    },
+    {
+      "url": "https://example.com/login",
+      "role": "AUTH",
+      "label": "AUTH Page (https://example.com/login)"
+    },
+    {
+      "url": "https://example.com/register",
+      "role": "REGISTRATION",
+      "label": "REGISTRATION Page (https://example.com/register)"
+    },
+    {
+      "url": "https://example.com/cart?step=1",
+      "role": "CHECKOUT",
+      "label": "CHECKOUT Page (https://example.com/cart?step=1)"
+    },
+    {
+      "url": "https://example.com/checkout?step=2",
+      "role": "CHECKOUT",
+      "label": "CHECKOUT Page (https://example.com/checkout?step=2)"
+    },
+    {
+      "url": "https://example.com/confirmation?step=3",
+      "role": "EXIT",
+      "label": "EXIT Page (https://example.com/confirmation?step=3)"
+    },
+    {
+      "url": "https://example.com/dashboard",
+      "role": "DASHBOARD",
+      "label": "DASHBOARD Page (https://example.com/dashboard)"
+    },
+    {
+      "url": "https://example.com/settings",
+      "role": "SETTINGS",
+      "label": "SETTINGS Page (https://example.com/settings)"
+    }
+  ],
+  "workflowEdges": [
+    {
+      "from": "https://example.com/",
+      "to": "https://example.com/login",
+      "type": "HIERARCHY"
+    },
+    {
+      "from": "https://example.com/",
+      "to": "https://example.com/register",
+      "type": "HIERARCHY"
+    },
+    {
+      "from": "https://example.com/",
+      "to": "https://example.com/cart?step=1",
+      "type": "HIERARCHY"
+    },
+    {
+      "from": "https://example.com/",
+      "to": "https://example.com/checkout?step=2",
+      "type": "HIERARCHY"
+    },
+    {
+      "from": "https://example.com/",
+      "to": "https://example.com/confirmation?step=3",
+      "type": "HIERARCHY"
+    },
+    {
+      "from": "https://example.com/",
+      "to": "https://example.com/dashboard",
+      "type": "HIERARCHY"
+    },
+    {
+      "from": "https://example.com/",
+      "to": "https://example.com/settings",
+      "type": "HIERARCHY"
+    }
+  ],
+  "funnels": [
+    {
+      "name": "Checkout Funnel",
+      "steps": [
+        "https://example.com/cart?step=1",
+        "https://example.com/checkout?step=2",
+        "https://example.com/confirmation?step=3"
+      ]
+    },
+    {
+      "name": "Authentication & Onboarding Flow",
+      "steps": [
+        "https://example.com/login",
+        "https://example.com/register"
+      ]
+    }
+  ],
+  "entryPoints": [
+    "https://example.com/"
+  ],
+  "exitPoints": [
+    "https://example.com/confirmation?step=3"
+  ],
+  "orphanPages": [],
+  "deadEnds": [
+    "https://example.com/login",
+    "https://example.com/register",
+    "https://example.com/cart?step=1",
+    "https://example.com/checkout?step=2",
+    "https://example.com/dashboard",
+    "https://example.com/settings"
+  ],
+  "averageWorkflowScore": 97,
+  "status": "AUDIT_COMPLETE",
+  "recommendations": [
+    "Provide clear call-to-action buttons or breadcrumb links on leaf destination pages."
+  ],
+  "executedWorkflows": [
+    {
+      "name": "Checkout Funnel",
+      "totalSteps": 3,
+      "executedSteps": 3,
+      "isBroken": false,
+      "isCircular": false,
+      "isInterrupted": false,
+      "isValidated": true,
+      "stepDetails": [
+        {
+          "step": 1,
+          "url": "https://example.com/cart?step=1",
+          "status": "VALIDATED",
+          "hasBreadcrumb": true,
+          "hasStepIndicator": true,
+          "hasNextPrev": true,
+          "backForwardVerified": false
+        },
+        {
+          "step": 2,
+          "url": "https://example.com/checkout?step=2",
+          "status": "VALIDATED",
+          "hasBreadcrumb": true,
+          "hasStepIndicator": true,
+          "hasNextPrev": true,
+          "backForwardVerified": false
+        },
+        {
+          "step": 3,
+          "url": "https://example.com/confirmation?step=3",
+          "status": "VALIDATED",
+          "hasBreadcrumb": true,
+          "hasStepIndicator": true,
+          "hasNextPrev": true,
+          "backForwardVerified": false
+        }
+      ]
+    },
+    {
+      "name": "Authentication & Onboarding Flow",
+      "totalSteps": 2,
+      "executedSteps": 2,
+      "isBroken": false,
+      "isCircular": false,
+      "isInterrupted": false,
+      "isValidated": true,
+      "stepDetails": [
+        {
+          "step": 1,
+          "url": "https://example.com/login",
+          "status": "VALIDATED",
+          "hasBreadcrumb": true,
+          "hasStepIndicator": true,
+          "hasNextPrev": true,
+          "backForwardVerified": false
+        },
+        {
+          "step": 2,
+          "url": "https://example.com/register",
+          "status": "VALIDATED",
+          "hasBreadcrumb": true,
+          "hasStepIndicator": true,
+          "hasNextPrev": true,
+          "backForwardVerified": false
+        }
+      ]
+    }
+  ],
+  "validatedFlows": [
+    "Checkout Funnel",
+    "Authentication & Onboarding Flow"
+  ],
+  "brokenFlows": [],
+  "circularFlows": [],
+  "interruptedFlows": [],
+  "workflowExecutionScore": 100,
+  "stateValidations": [
+    {
+      "funnelName": "Checkout Funnel",
+      "queryCheck": {
+        "hasQueryContext": true,
+        "paramKeys": [
+          "step"
+        ],
+        "queryConsistent": true
+      }
+    },
+    {
+      "funnelName": "Authentication & Onboarding Flow",
+      "queryCheck": {
+        "hasQueryContext": false,
+        "paramKeys": [],
+        "queryConsistent": true
+      }
+    }
+  ],
+  "refreshValidations": [
+    {
+      "stepUrl": "https://example.com/cart?step=1",
+      "refreshSuccessful": true,
+      "pathRetained": true,
+      "stateRetained": false
+    },
+    {
+      "stepUrl": "https://example.com/login",
+      "refreshSuccessful": true,
+      "pathRetained": true,
+      "stateRetained": false
+    }
+  ],
+  "workflowStateScore": 100
+}

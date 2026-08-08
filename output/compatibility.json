@@ -1,0 +1,20 @@
+{
+  "websiteUrl": "https://example.com",
+  "framework": "React, Next.js",
+  "renderingType": "Hybrid (SSR + CSR)",
+  "routingStrategy": "History API Routing",
+  "dynamicBehavior": {
+    "hasShadowDom": false,
+    "hasLazyLoading": true,
+    "hasVirtualList": false
+  },
+  "compatibilityScore": 100,
+  "riskLevel": "LOW",
+  "recommendedStrategy": {
+    "waitUntil": "networkidle",
+    "navigationDelayMs": 500,
+    "shadowDomSupport": false,
+    "virtualListSupport": false
+  },
+  "status": "ANALYSIS_COMPLETE"
+}

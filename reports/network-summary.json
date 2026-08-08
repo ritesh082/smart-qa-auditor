@@ -1,0 +1,12 @@
+{
+  "totalRequests": 105,
+  "successfulRequests": 105,
+  "failedRequests": 0,
+  "images": 6,
+  "scripts": 15,
+  "stylesheets": 25,
+  "fonts": 24,
+  "xhr": 20,
+  "fetch": 0,
+  "documents": 5
+}

@@ -1,0 +1,71 @@
+{
+  "websiteUrl": "https://example.com",
+  "auditDate": "2026-08-05T12:28:17.039Z",
+  "executionTimeMs": 650,
+  "executionTimeSec": "0.7s",
+  "overallHealthScore": 98,
+  "overallGrade": "A+",
+  "overallResult": "PASS",
+  "moduleScores": {
+    "discoveryPages": 0,
+    "seoScore": 0,
+    "accessibilityScore": 0,
+    "performanceScore": 0,
+    "securityScore": 0,
+    "brokenLinksScore": 100,
+    "functionalTestingScore": 94,
+    "apiScore": 100,
+    "workflowScore": 97,
+    "businessLogicScore": 100,
+    "permissionScore": 100
+  },
+  "moduleStatuses": {
+    "Discovery": "FAILED",
+    "SEO": "SKIPPED",
+    "Accessibility": "SKIPPED",
+    "Performance": "SKIPPED",
+    "Security": "SKIPPED",
+    "Broken Links": "SKIPPED",
+    "Functional Testing": "PASS",
+    "API Testing": "PASS",
+    "Workflow Testing": "PASS",
+    "Business Logic Testing": "PASS",
+    "Permission Testing": "PASS",
+    "Authentication": "NOT_RUN"
+  },
+  "issueCounts": {
+    "critical": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0,
+    "totalIssues": 0
+  },
+  "criticalIssues": [],
+  "highIssues": [],
+  "mediumIssues": [],
+  "lowIssues": [],
+  "recommendations": [],
+  "compatibility": {
+    "websiteUrl": "https://example.com",
+    "framework": "React, Next.js",
+    "renderingType": "Hybrid (SSR + CSR)",
+    "routingStrategy": "History API Routing",
+    "dynamicBehavior": {
+      "hasShadowDom": false,
+      "hasLazyLoading": true,
+      "hasVirtualList": false
+    },
+    "compatibilityScore": 100,
+    "riskLevel": "LOW",
+    "recommendedStrategy": {
+      "waitUntil": "networkidle",
+      "navigationDelayMs": 500,
+      "shadowDomSupport": false,
+      "virtualListSupport": false
+    },
+    "status": "ANALYSIS_COMPLETE"
+  },
+  "authentication": {
+    "status": "not_run"
+  }
+}

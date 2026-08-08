@@ -1,0 +1,31 @@
+{
+  "websiteUrl": "https://example.com",
+  "totalPagesAudited": 3,
+  "totalEndpointsDiscovered": 3,
+  "baseUrl": "https://example.com/api",
+  "averageApiScore": 100,
+  "status": "DISCOVERY_COMPLETE",
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/api/v1/users",
+      "url": "https://example.com/api/v1/users",
+      "source": "network_traffic",
+      "resourceType": "fetch"
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/orders",
+      "url": "https://example.com/api/v1/orders",
+      "source": "network_traffic",
+      "resourceType": "fetch"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/orders/12",
+      "url": "https://example.com/api/v1/orders/12",
+      "source": "network_traffic",
+      "resourceType": "xhr"
+    }
+  ]
+}

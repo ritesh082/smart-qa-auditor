@@ -1,0 +1,27 @@
+{
+  "websiteUrl": "https://example.com/",
+  "totalPagesDiscovered": 10,
+  "totalPagesAudited": 4,
+  "averageFunctionalScore": 94,
+  "totalInteractiveElements": 42,
+  "summaryCounts": {
+    "forms": 2,
+    "buttons": 15,
+    "navigation": 25
+  },
+  "pages": [
+    {
+      "url": "https://example.com/",
+      "status": 200,
+      "functionalScore": 94,
+      "totalInteractiveElements": 42,
+      "counts": {
+        "forms": 2,
+        "buttons": 15,
+        "navigation": 25
+      },
+      "elements": [],
+      "explainability": []
+    }
+  ]
+}

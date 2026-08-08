@@ -1,0 +1,117 @@
+{
+  "websiteUrl": "https://karigar.click/",
+  "browser": "chromium",
+  "sitemapUrl": null,
+  "maxDepth": 6,
+  "maxPages": 5000,
+  "enableKeyboardNavigation": false,
+  "selectedKeys": [
+    "1",
+    "5",
+    "4"
+  ],
+  "selectedAudits": [
+    "Website Discovery",
+    "Security Audit",
+    "Performance Audit"
+  ],
+  "moduleConfig": {
+    "discovery": {
+      "maxPages": 5000,
+      "maxDepth": 6,
+      "followSitemap": true,
+      "followRedirects": true,
+      "respectRobotsTxt": true,
+      "normalizeHttps": true,
+      "crawlSubdomains": true
+    },
+    "security": {
+      "checkSSL": true,
+      "checkSecurityHeaders": true,
+      "checkCookieFlags": true,
+      "checkMixedContent": true,
+      "checkCSP": true,
+      "checkHSTS": true,
+      "checkClickjacking": true,
+      "checkXSS": true
+    },
+    "performance": {
+      "checkHeavyImages": true,
+      "checkRenderBlockingResources": false,
+      "checkCacheHeaders": true,
+      "checkCompression": true,
+      "checkNetworkAnalysis": true,
+      "checkUnusedCss": true,
+      "checkUnusedJs": true
+    },
+    "reporting": {
+      "generateJsonReport": true,
+      "generateHtmlReport": true,
+      "generateExecutiveReport": true,
+      "showRecommendations": true,
+      "showTechnicalDetails": true
+    },
+    "functionalTesting": {
+      "testForms": true,
+      "testButtons": true,
+      "testNavigation": true,
+      "testDropdowns": true,
+      "testModals": true,
+      "testTabs": true,
+      "testAccordions": true,
+      "testSearch": true,
+      "testPagination": true,
+      "testTables": true,
+      "testFileUpload": false,
+      "testFileDownload": true,
+      "testValidation": true,
+      "testEmptyStates": true,
+      "testLogoutDetect": true,
+      "maxPagesPerRun": 50,
+      "maxElementsPerPage": 20
+    },
+    "api": {
+      "testEndpointDiscovery": true,
+      "testHttpStatus": true,
+      "testResponseTime": true,
+      "testJsonStructure": true,
+      "testHeaders": true,
+      "maxEndpointsPerRun": 50,
+      "timeoutMs": 10000
+    },
+    "workflow": {
+      "enabled": true,
+      "maxWorkflowsPerRun": 10,
+      "timeoutMs": 30000,
+      "testNavigationFlow": true,
+      "testMultiStepForms": true,
+      "testWizardFlow": true,
+      "testCheckoutFlow": true,
+      "testAuthenticationFlow": true,
+      "testStatePersistence": true
+    },
+    "businessLogic": {
+      "enabled": true,
+      "maxPagesPerRun": 20,
+      "timeoutMs": 30000,
+      "validateRequiredFields": true,
+      "validateConditionalFields": true,
+      "validateNumericRules": true,
+      "validateDateRules": true,
+      "validateDuplicateRules": true,
+      "validateBusinessCalculations": true,
+      "validateWorkflowRules": true
+    },
+    "permission": {
+      "enabled": true,
+      "maxPagesPerRun": 20,
+      "timeoutMs": 30000,
+      "testRoleAccess": true,
+      "testProtectedRoutes": true,
+      "testUnauthorizedAccess": true,
+      "testHiddenElements": true,
+      "testRouteProtection": true,
+      "testPermissionInheritance": true
+    }
+  }
+}

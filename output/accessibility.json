@@ -1,0 +1,5496 @@
+{
+  "websiteUrl": "https://karigar.click/",
+  "totalPagesAudited": 148,
+  "averageAccessibilityScore": 0,
+  "overallWcagGrade": "AA",
+  "summary": {
+    "totalViolations": 0,
+    "criticalViolations": 0,
+    "seriousViolations": 0,
+    "moderateViolations": 0,
+    "pagesWithTitleIssue": 148,
+    "pagesWithLangIssue": 148,
+    "pagesWithAltIssue": 0,
+    "pagesWithInputIssue": 0,
+    "pagesWithHeadingIssue": 148,
+    "pagesWithLandmarkIssue": 148
+  },
+  "pages": [
+    {
+      "url": "https://karigar.click/",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/about",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/announcement-post-without-image",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/blog",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/blog/page/2",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/cart-2",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/category/design",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/category/events",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/category/links-quotes",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/category/news",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/category/social",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/category/technology",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/category/uncategorized",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/category/videos",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/compare",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/contact-us",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/faq",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/feed",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/hello-world",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/hololens-technical-details-emerge",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/home-v2",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/home-v3",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/home-v3-full-color-background",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/home-v6",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/home-v7",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/home-v8",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/home-v9",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/my-account-2",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/my-account-2/lost-password",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/privacy-policies",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product-category/backlit-wall-art",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product-category/indian-traditional-art",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product-category/key-hanger",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product-category/religious-art",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product-category/table-decor",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product-category/uncategorized",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product-category/wall-clocks",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product-category/wall-frames",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product-category/wall-mirrors",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product-tag/backlit-wall-art",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product-tag/indian-traditional-art",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product-tag/key-hanger",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product-tag/religious-art",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product-tag/table-decor",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product-tag/wall-clocks",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product-tag/wall-frames",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/4-bird-branch",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/4ft-peacock",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/5-sardar-sitting-frame",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/6-bird",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/6ft-peacock",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/acid-nano-tree",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/blue-bike-clock",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/blue-bird-tree",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/blue-golden-verticle-clock",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/blue-owl",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/branch-leaf-clock",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/brown-bird-tree",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/brown-tree-clock",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/budha-tree",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/budha-tree-key-hanger",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/butterfly-ring",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/camel-key-hanger",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/circle-doll-s-3",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/cycle-clock",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/dancing-2-lady-key-hanger",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/deer-tree",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/dholak-ganesha",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/double-half-chand-circle-leaf",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/double-peacock-in-ring",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/ganesh-key-hanger",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/golden-branch-leaf",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/golden-circle-on-wooden-base",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/golden-leaf-ring",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/golden-mirror-s-3",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/golden-suraj-ghoda",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/guitar-key-hanger",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/guitar-men-key-hanger",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/half-chand-zingo-leaf-wall-art",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/half-circle-tower-leaf-clock",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/half-cut-clock-rose-gold",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/half-cut-table-clock-golden",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/high-roman-clock",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/horse-bottle-stand",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/krishna-har",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/large-cutting-ganesha",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/leaf-musician",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/leaf-tower-clock",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/map",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/medium-ganesha",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/multi-acid-leaf-white-number-clock",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/multi-color-scooter-key-hanger",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/multicolor-dome",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/multicolor-moon-dome",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/musician-ganesha-s-2",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/namste-door-hanger",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/new-verticle-clock",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/number-clock",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/om-circle",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/owl-key-hanger",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/peacock-in-ring",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/plate-cycle-key-hanger",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/pyano-man-key-hanger",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/radha-krishna-under-tree",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/radha-krishna-under-tree-2",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/rutic-color-bike-big",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/sardar-dancing-in-frame",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/shri-nath",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/silver-flower-ganesha",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/single-lady-frame",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/sitting-doll-in-jhula",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/small-ganesha",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/standing-3-musician-frame",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/standing-guitar-ganesha",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/stool-set-5",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/tabla-ganesha",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/tree-key-hanger",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/umberlla",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/usa-big-bike",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/usa-bike-clock",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/v-shape-cycle-pen-stand",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/v-shape-jhula-doll-hanging",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/welcome-door-hanger",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/wire-round-clock",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/yellow-ganesha-diya",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/product/yoa-tree",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/robot-wars-now-closed",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/robot-wars-now-closed-post-with-audio-2",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/robot-wars-now-closed-post-with-gallery",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/robot-wars-now-closed-post-with-video",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/shop",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/shop-2",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/spacex-falcon-explodes-after-landing-2",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/store-directory",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/tag/amazon-like",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/tag/awesome",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/tag/bootstrap",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/tag/buy-it",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/tag/clean-design",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/tag/electronics",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/tag/theme",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/tag/video-post-format",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/tag/woocommerce",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/tag/wordpress",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/terms-and-conditions",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/the-first-flowers-in-space",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/track-your-order",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    },
+    {
+      "url": "https://karigar.click/wishlist",
+      "status": 0,
+      "accessibilityScore": 0,
+      "wcagGrade": "Unknown",
+      "wcagGradeExplanation": "Page could not be loaded for accessibility analysis.",
+      "issues": {
+        "error": "missingAltCount is not defined",
+        "missingAltCount": 0,
+        "unlabeledInputsCount": 0,
+        "missingLang": true,
+        "missingTitle": true,
+        "emptyButtonsCount": 0,
+        "emptyLinksCount": 0,
+        "ariaLandmarks": {
+          "hasMain": false,
+          "hasNav": false,
+          "hasHeader": false,
+          "hasFooter": false
+        },
+        "headingStructure": {
+          "h1Count": 0,
+          "h2Count": 0,
+          "h3Count": 0,
+          "h4Count": 0,
+          "h5Count": 0,
+          "h6Count": 0,
+          "hasHeadingSkip": false,
+          "headingSkipDetails": []
+        },
+        "skipNavigation": {
+          "hasSkipNav": false
+        },
+        "keyboard": null
+      },
+      "wcagViolations": []
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "websiteUrl": "https://example.com",
+  "totalPagesDiscovered": 5,
+  "totalRulesEvaluated": 0,
+  "averageBusinessLogicScore": 100,
+  "status": "FOUNDATION_READY",
+  "rules": []
+}

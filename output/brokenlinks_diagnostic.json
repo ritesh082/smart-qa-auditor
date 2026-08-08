@@ -1,0 +1,105 @@
+{
+  "sample": [
+    {
+      "page": "https://karigar.click/",
+      "gotoMs": 3207,
+      "evalMs": 347,
+      "probeMs": 41988,
+      "totalLinks": 694,
+      "urlsProbed": 264,
+      "fromCache": 6,
+      "fetched": 258
+    },
+    {
+      "page": "https://karigar.click/about",
+      "gotoMs": 1454,
+      "evalMs": 55,
+      "probeMs": 7113,
+      "totalLinks": 191,
+      "urlsProbed": 104,
+      "fromCache": 73,
+      "fetched": 31
+    },
+    {
+      "page": "https://karigar.click/announcement-post-without-image",
+      "gotoMs": 1150,
+      "evalMs": 58,
+      "probeMs": 5609,
+      "totalLinks": 207,
+      "urlsProbed": 109,
+      "fromCache": 82,
+      "fetched": 27
+    },
+    {
+      "page": "https://karigar.click/blog",
+      "gotoMs": 1201,
+      "evalMs": 81,
+      "probeMs": 1929,
+      "totalLinks": 260,
+      "urlsProbed": 120,
+      "fromCache": 114,
+      "fetched": 6
+    },
+    {
+      "page": "https://karigar.click/blog/page/2",
+      "gotoMs": 1189,
+      "evalMs": 46,
+      "probeMs": 840,
+      "totalLinks": 199,
+      "urlsProbed": 108,
+      "fromCache": 107,
+      "fetched": 1
+    },
+    {
+      "page": "https://karigar.click/cart-2",
+      "gotoMs": 1570,
+      "evalMs": 82,
+      "probeMs": 2310,
+      "totalLinks": 267,
+      "urlsProbed": 95,
+      "fromCache": 83,
+      "fetched": 12
+    },
+    {
+      "page": "https://karigar.click/category/design",
+      "gotoMs": 1335,
+      "evalMs": 88,
+      "probeMs": 0,
+      "totalLinks": 236,
+      "urlsProbed": 120,
+      "fromCache": 120,
+      "fetched": 0
+    },
+    {
+      "page": "https://karigar.click/category/events",
+      "gotoMs": 1351,
+      "evalMs": 57,
+      "probeMs": 0,
+      "totalLinks": 213,
+      "urlsProbed": 115,
+      "fromCache": 115,
+      "fetched": 0
+    },
+    {
+      "page": "https://karigar.click/category/links-quotes",
+      "gotoMs": 1186,
+      "evalMs": 52,
+      "probeMs": 794,
+      "totalLinks": 206,
+      "urlsProbed": 115,
+      "fromCache": 114,
+      "fetched": 1
+    },
+    {
+      "page": "https://karigar.click/category/news",
+      "gotoMs": 1340,
+      "evalMs": 114,
+      "probeMs": 0,
+      "totalLinks": 221,
+      "urlsProbed": 116,
+      "fromCache": 116,
+      "fetched": 0
+    }
+  ],
+  "probeCache": 329
+}

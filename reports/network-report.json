@@ -1,0 +1,632 @@
+[
+  {
+    "url": "https://myfasthr.com/",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "document"
+  },
+  {
+    "url": "https://myfasthr.com/assets/chunk-BEqpzyXh.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script"
+  },
+  {
+    "url": "https://myfasthr.com/assets/typeof-DmQ5kzpc.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script"
+  },
+  {
+    "url": "https://myfasthr.com/assets/index-D77CUJaP.css",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://myfasthr.com/assets/index-t9tKQ7Y0.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/robotoflex/v30/NaNNepOXO_NexZs0b5QrzlOHb8wCikXpYqmZsWI-__OGbt8jZktqc2V3Zs0KvDLdBP8SBZtOs2IifRuUZQMsPJtUsR4DEK6cULNeUx9XgTnH37Ha_FIAp4Fm0PP1hw45DntW2x0wZGzhPmr1YNMYKYn9_1IQXGwJAiUJVUMdN5YUW4O8HtSoXjC79QRyaLshNDUf3e0O-gn5rrZCu20YNau4OPE.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://myfasthr.com/api/public/branding",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://myfasthr.com/api/public/branding",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://myfasthr.com/api/public/branding",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://myfasthr.com/api/public/branding",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://myfasthr.com/favicon.svg",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "other"
+  },
+  {
+    "url": "https://myfasthr.com/uploads/branding/logo-1780722452782.png",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "image"
+  },
+  {
+    "url": "https://myfasthr.com/uploads/branding/favicon-1780722492305.png",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "other"
+  },
+  {
+    "url": "https://myfasthr.com/features",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "document"
+  },
+  {
+    "url": "https://myfasthr.com/assets/chunk-BEqpzyXh.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script"
+  },
+  {
+    "url": "https://myfasthr.com/assets/typeof-DmQ5kzpc.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script"
+  },
+  {
+    "url": "https://myfasthr.com/assets/index-D77CUJaP.css",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://myfasthr.com/assets/index-t9tKQ7Y0.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/robotoflex/v30/NaNNepOXO_NexZs0b5QrzlOHb8wCikXpYqmZsWI-__OGbt8jZktqc2V3Zs0KvDLdBP8SBZtOs2IifRuUZQMsPJtUsR4DEK6cULNeUx9XgTnH37Ha_FIAp4Fm0PP1hw45DntW2x0wZGzhPmr1YNMYKYn9_1IQXGwJAiUJVUMdN5YUW4O8HtSoXjC79QRyaLshNDUf3e0O-gn5rrZCu20YNau4OPE.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://myfasthr.com/assets/workforce_preview.png",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "image"
+  },
+  {
+    "url": "https://myfasthr.com/favicon.svg",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "other"
+  },
+  {
+    "url": "https://myfasthr.com/api/public/branding",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://myfasthr.com/api/public/branding",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://myfasthr.com/api/public/branding",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://myfasthr.com/api/public/branding",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://myfasthr.com/uploads/branding/logo-1780722452782.png",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "image"
+  },
+  {
+    "url": "https://myfasthr.com/uploads/branding/favicon-1780722492305.png",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "other"
+  },
+  {
+    "url": "https://myfasthr.com/pricing",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "document"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://myfasthr.com/assets/chunk-BEqpzyXh.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script"
+  },
+  {
+    "url": "https://myfasthr.com/assets/typeof-DmQ5kzpc.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script"
+  },
+  {
+    "url": "https://myfasthr.com/assets/index-D77CUJaP.css",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/robotoflex/v30/NaNNepOXO_NexZs0b5QrzlOHb8wCikXpYqmZsWI-__OGbt8jZktqc2V3Zs0KvDLdBP8SBZtOs2IifRuUZQMsPJtUsR4DEK6cULNeUx9XgTnH37Ha_FIAp4Fm0PP1hw45DntW2x0wZGzhPmr1YNMYKYn9_1IQXGwJAiUJVUMdN5YUW4O8HtSoXjC79QRyaLshNDUf3e0O-gn5rrZCu20YNau4OPE.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://myfasthr.com/assets/index-t9tKQ7Y0.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script"
+  },
+  {
+    "url": "https://myfasthr.com/favicon.svg",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "other"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://myfasthr.com/api/public/branding",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://myfasthr.com/uploads/branding/logo-1780722452782.png",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "image"
+  },
+  {
+    "url": "https://myfasthr.com/api/public/branding",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://myfasthr.com/api/public/branding",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://myfasthr.com/api/public/branding",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://myfasthr.com/uploads/branding/favicon-1780722492305.png",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "other"
+  },
+  {
+    "url": "https://myfasthr.com/about",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "document"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://myfasthr.com/assets/chunk-BEqpzyXh.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script"
+  },
+  {
+    "url": "https://myfasthr.com/assets/typeof-DmQ5kzpc.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script"
+  },
+  {
+    "url": "https://myfasthr.com/assets/index-D77CUJaP.css",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/robotoflex/v30/NaNNepOXO_NexZs0b5QrzlOHb8wCikXpYqmZsWI-__OGbt8jZktqc2V3Zs0KvDLdBP8SBZtOs2IifRuUZQMsPJtUsR4DEK6cULNeUx9XgTnH37Ha_FIAp4Fm0PP1hw45DntW2x0wZGzhPmr1YNMYKYn9_1IQXGwJAiUJVUMdN5YUW4O8HtSoXjC79QRyaLshNDUf3e0O-gn5rrZCu20YNau4OPE.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://myfasthr.com/assets/index-t9tKQ7Y0.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script"
+  },
+  {
+    "url": "https://myfasthr.com/favicon.svg",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "other"
+  },
+  {
+    "url": "https://myfasthr.com/api/public/branding",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://myfasthr.com/api/public/branding",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://myfasthr.com/api/public/branding",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://myfasthr.com/api/public/branding",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://myfasthr.com/uploads/branding/logo-1780722452782.png",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "image"
+  },
+  {
+    "url": "https://myfasthr.com/uploads/branding/favicon-1780722492305.png",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "other"
+  },
+  {
+    "url": "https://myfasthr.com/support",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "document"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://myfasthr.com/assets/chunk-BEqpzyXh.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script"
+  },
+  {
+    "url": "https://myfasthr.com/assets/typeof-DmQ5kzpc.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script"
+  },
+  {
+    "url": "https://myfasthr.com/assets/index-D77CUJaP.css",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "stylesheet"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1xlFQ.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://fonts.gstatic.com/s/robotoflex/v30/NaNNepOXO_NexZs0b5QrzlOHb8wCikXpYqmZsWI-__OGbt8jZktqc2V3Zs0KvDLdBP8SBZtOs2IifRuUZQMsPJtUsR4DEK6cULNeUx9XgTnH37Ha_FIAp4Fm0PP1hw45DntW2x0wZGzhPmr1YNMYKYn9_1IQXGwJAiUJVUMdN5YUW4O8HtSoXjC79QRyaLshNDUf3e0O-gn5rrZCu20YNau4OPE.woff2",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "font"
+  },
+  {
+    "url": "https://myfasthr.com/assets/index-t9tKQ7Y0.js",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "script"
+  },
+  {
+    "url": "https://myfasthr.com/favicon.svg",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "other"
+  },
+  {
+    "url": "https://myfasthr.com/api/public/branding",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://myfasthr.com/api/public/branding",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://myfasthr.com/api/public/branding",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://myfasthr.com/api/public/branding",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "xhr"
+  },
+  {
+    "url": "https://myfasthr.com/uploads/branding/logo-1780722452782.png",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "image"
+  },
+  {
+    "url": "https://myfasthr.com/uploads/branding/favicon-1780722492305.png",
+    "status": 200,
+    "method": "GET",
+    "resourceType": "other"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "websiteUrl": "https://example.com",
+  "totalPagesDiscovered": 5,
+  "totalPermissionsAudited": 0,
+  "averagePermissionScore": 100,
+  "status": "FOUNDATION_READY",
+  "permissions": []
+}

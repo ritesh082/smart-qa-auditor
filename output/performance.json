@@ -1,0 +1,4744 @@
+{
+  "websiteUrl": "https://karigar.click/",
+  "totalPagesAudited": 148,
+  "averagePerformanceScore": 87,
+  "coreWebVitalsNote": "LCP, CLS, and FID are not measurable in a headless Playwright environment and are reported as N/A.",
+  "pages": [
+    {
+      "url": "https://karigar.click/",
+      "status": 200,
+      "performanceScore": 65,
+      "metrics": {
+        "ttfbMs": 852,
+        "domContentLoadedMs": 2924,
+        "loadTimeMs": 3874,
+        "domElementCount": 3937,
+        "scriptCount": 40,
+        "stylesheetCount": 10,
+        "imageCount": 94,
+        "totalDurationMs": 3901
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/about",
+      "status": 200,
+      "performanceScore": 100,
+      "metrics": {
+        "ttfbMs": 490,
+        "domContentLoadedMs": 1309,
+        "loadTimeMs": 1369,
+        "domElementCount": 765,
+        "scriptCount": 34,
+        "stylesheetCount": 10,
+        "imageCount": 20,
+        "totalDurationMs": 1377
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/announcement-post-without-image",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 645,
+        "domContentLoadedMs": 1249,
+        "loadTimeMs": 1402,
+        "domElementCount": 849,
+        "scriptCount": 35,
+        "stylesheetCount": 9,
+        "imageCount": 22,
+        "totalDurationMs": 1410
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/blog",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 515,
+        "domContentLoadedMs": 1162,
+        "loadTimeMs": 2165,
+        "domElementCount": 993,
+        "scriptCount": 35,
+        "stylesheetCount": 9,
+        "imageCount": 28,
+        "totalDurationMs": 2172
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/blog/page/2",
+      "status": 200,
+      "performanceScore": 95,
+      "metrics": {
+        "ttfbMs": 558,
+        "domContentLoadedMs": 1156,
+        "loadTimeMs": 1194,
+        "domElementCount": 783,
+        "scriptCount": 34,
+        "stylesheetCount": 9,
+        "imageCount": 21,
+        "totalDurationMs": 1203
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/cart-2",
+      "status": 200,
+      "performanceScore": 100,
+      "metrics": {
+        "ttfbMs": 500,
+        "domContentLoadedMs": 1368,
+        "loadTimeMs": 1406,
+        "domElementCount": 706,
+        "scriptCount": 41,
+        "stylesheetCount": 10,
+        "imageCount": 16,
+        "totalDurationMs": 1413
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/category/design",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 567,
+        "domContentLoadedMs": 1401,
+        "loadTimeMs": 1502,
+        "domElementCount": 878,
+        "scriptCount": 35,
+        "stylesheetCount": 9,
+        "imageCount": 26,
+        "totalDurationMs": 1509
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/category/events",
+      "status": 200,
+      "performanceScore": 100,
+      "metrics": {
+        "ttfbMs": 481,
+        "domContentLoadedMs": 1034,
+        "loadTimeMs": 1066,
+        "domElementCount": 785,
+        "scriptCount": 34,
+        "stylesheetCount": 9,
+        "imageCount": 21,
+        "totalDurationMs": 1076
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/category/links-quotes",
+      "status": 200,
+      "performanceScore": 100,
+      "metrics": {
+        "ttfbMs": 483,
+        "domContentLoadedMs": 1015,
+        "loadTimeMs": 1041,
+        "domElementCount": 771,
+        "scriptCount": 34,
+        "stylesheetCount": 9,
+        "imageCount": 21,
+        "totalDurationMs": 1048
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/category/news",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 514,
+        "domContentLoadedMs": 1127,
+        "loadTimeMs": 1180,
+        "domElementCount": 812,
+        "scriptCount": 34,
+        "stylesheetCount": 9,
+        "imageCount": 21,
+        "totalDurationMs": 1191
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/category/social",
+      "status": 200,
+      "performanceScore": 100,
+      "metrics": {
+        "ttfbMs": 481,
+        "domContentLoadedMs": 1078,
+        "loadTimeMs": 1109,
+        "domElementCount": 772,
+        "scriptCount": 34,
+        "stylesheetCount": 9,
+        "imageCount": 21,
+        "totalDurationMs": 1117
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/category/technology",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 512,
+        "domContentLoadedMs": 1067,
+        "loadTimeMs": 1117,
+        "domElementCount": 899,
+        "scriptCount": 35,
+        "stylesheetCount": 9,
+        "imageCount": 28,
+        "totalDurationMs": 1128
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/category/uncategorized",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 532,
+        "domContentLoadedMs": 1309,
+        "loadTimeMs": 1473,
+        "domElementCount": 995,
+        "scriptCount": 35,
+        "stylesheetCount": 9,
+        "imageCount": 28,
+        "totalDurationMs": 1482
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/category/videos",
+      "status": 200,
+      "performanceScore": 95,
+      "metrics": {
+        "ttfbMs": 512,
+        "domContentLoadedMs": 1114,
+        "loadTimeMs": 1322,
+        "domElementCount": 788,
+        "scriptCount": 34,
+        "stylesheetCount": 9,
+        "imageCount": 21,
+        "totalDurationMs": 1330
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/compare",
+      "status": 200,
+      "performanceScore": 95,
+      "metrics": {
+        "ttfbMs": 640,
+        "domContentLoadedMs": 1177,
+        "loadTimeMs": 1209,
+        "domElementCount": 697,
+        "scriptCount": 34,
+        "stylesheetCount": 9,
+        "imageCount": 16,
+        "totalDurationMs": 1220
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/contact-us",
+      "status": 200,
+      "performanceScore": 95,
+      "metrics": {
+        "ttfbMs": 469,
+        "domContentLoadedMs": 995,
+        "loadTimeMs": 2216,
+        "domElementCount": 724,
+        "scriptCount": 34,
+        "stylesheetCount": 10,
+        "imageCount": 16,
+        "totalDurationMs": 2224
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/faq",
+      "status": 200,
+      "performanceScore": 95,
+      "metrics": {
+        "ttfbMs": 571,
+        "domContentLoadedMs": 1329,
+        "loadTimeMs": 1349,
+        "domElementCount": 771,
+        "scriptCount": 36,
+        "stylesheetCount": 12,
+        "imageCount": 16,
+        "totalDurationMs": 1357
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/feed",
+      "status": 200,
+      "performanceScore": 100,
+      "metrics": {
+        "ttfbMs": 382,
+        "domContentLoadedMs": 815,
+        "loadTimeMs": 816,
+        "domElementCount": 5,
+        "scriptCount": 0,
+        "stylesheetCount": 0,
+        "imageCount": 0,
+        "totalDurationMs": 823
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/hello-world",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 534,
+        "domContentLoadedMs": 1209,
+        "loadTimeMs": 1239,
+        "domElementCount": 856,
+        "scriptCount": 35,
+        "stylesheetCount": 9,
+        "imageCount": 23,
+        "totalDurationMs": 1248
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/hololens-technical-details-emerge",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 523,
+        "domContentLoadedMs": 1106,
+        "loadTimeMs": 1135,
+        "domElementCount": 840,
+        "scriptCount": 35,
+        "stylesheetCount": 9,
+        "imageCount": 23,
+        "totalDurationMs": 1141
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/home-v2",
+      "status": 200,
+      "performanceScore": 65,
+      "metrics": {
+        "ttfbMs": 1073,
+        "domContentLoadedMs": 2099,
+        "loadTimeMs": 2664,
+        "domElementCount": 6221,
+        "scriptCount": 42,
+        "stylesheetCount": 10,
+        "imageCount": 149,
+        "totalDurationMs": 2671
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/home-v3",
+      "status": 200,
+      "performanceScore": 75,
+      "metrics": {
+        "ttfbMs": 808,
+        "domContentLoadedMs": 1611,
+        "loadTimeMs": 1953,
+        "domElementCount": 4817,
+        "scriptCount": 40,
+        "stylesheetCount": 10,
+        "imageCount": 119,
+        "totalDurationMs": 1962
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/home-v3-full-color-background",
+      "status": 200,
+      "performanceScore": 75,
+      "metrics": {
+        "ttfbMs": 773,
+        "domContentLoadedMs": 1548,
+        "loadTimeMs": 1812,
+        "domElementCount": 3938,
+        "scriptCount": 40,
+        "stylesheetCount": 10,
+        "imageCount": 98,
+        "totalDurationMs": 1818
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/home-v6",
+      "status": 200,
+      "performanceScore": 65,
+      "metrics": {
+        "ttfbMs": 1068,
+        "domContentLoadedMs": 1927,
+        "loadTimeMs": 2598,
+        "domElementCount": 8262,
+        "scriptCount": 37,
+        "stylesheetCount": 9,
+        "imageCount": 191,
+        "totalDurationMs": 2602
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/home-v7",
+      "status": 200,
+      "performanceScore": 75,
+      "metrics": {
+        "ttfbMs": 843,
+        "domContentLoadedMs": 1751,
+        "loadTimeMs": 1967,
+        "domElementCount": 3802,
+        "scriptCount": 41,
+        "stylesheetCount": 10,
+        "imageCount": 97,
+        "totalDurationMs": 1974
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/home-v8",
+      "status": 200,
+      "performanceScore": 55,
+      "metrics": {
+        "ttfbMs": 1050,
+        "domContentLoadedMs": 1890,
+        "loadTimeMs": 3161,
+        "domElementCount": 6053,
+        "scriptCount": 40,
+        "stylesheetCount": 10,
+        "imageCount": 133,
+        "totalDurationMs": 3169
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/home-v9",
+      "status": 200,
+      "performanceScore": 75,
+      "metrics": {
+        "ttfbMs": 822,
+        "domContentLoadedMs": 1664,
+        "loadTimeMs": 2598,
+        "domElementCount": 3724,
+        "scriptCount": 40,
+        "stylesheetCount": 10,
+        "imageCount": 89,
+        "totalDurationMs": 2605
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/my-account-2",
+      "status": 200,
+      "performanceScore": 95,
+      "metrics": {
+        "ttfbMs": 521,
+        "domContentLoadedMs": 1263,
+        "loadTimeMs": 1299,
+        "domElementCount": 744,
+        "scriptCount": 35,
+        "stylesheetCount": 10,
+        "imageCount": 16,
+        "totalDurationMs": 1308
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/my-account-2/lost-password",
+      "status": 200,
+      "performanceScore": 95,
+      "metrics": {
+        "ttfbMs": 509,
+        "domContentLoadedMs": 1275,
+        "loadTimeMs": 1302,
+        "domElementCount": 723,
+        "scriptCount": 46,
+        "stylesheetCount": 10,
+        "imageCount": 16,
+        "totalDurationMs": 1310
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/privacy-policies",
+      "status": 200,
+      "performanceScore": 95,
+      "metrics": {
+        "ttfbMs": 535,
+        "domContentLoadedMs": 1087,
+        "loadTimeMs": 1117,
+        "domElementCount": 747,
+        "scriptCount": 35,
+        "stylesheetCount": 10,
+        "imageCount": 16,
+        "totalDurationMs": 1123
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product-category/backlit-wall-art",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 602,
+        "domContentLoadedMs": 1288,
+        "loadTimeMs": 1370,
+        "domElementCount": 1189,
+        "scriptCount": 47,
+        "stylesheetCount": 9,
+        "imageCount": 28,
+        "totalDurationMs": 1376
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product-category/indian-traditional-art",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 575,
+        "domContentLoadedMs": 1190,
+        "loadTimeMs": 1248,
+        "domElementCount": 1193,
+        "scriptCount": 47,
+        "stylesheetCount": 9,
+        "imageCount": 28,
+        "totalDurationMs": 1256
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product-category/key-hanger",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 584,
+        "domContentLoadedMs": 1189,
+        "loadTimeMs": 1248,
+        "domElementCount": 1353,
+        "scriptCount": 47,
+        "stylesheetCount": 9,
+        "imageCount": 32,
+        "totalDurationMs": 1254
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product-category/religious-art",
+      "status": 200,
+      "performanceScore": 80,
+      "metrics": {
+        "ttfbMs": 623,
+        "domContentLoadedMs": 1230,
+        "loadTimeMs": 1310,
+        "domElementCount": 1541,
+        "scriptCount": 47,
+        "stylesheetCount": 9,
+        "imageCount": 36,
+        "totalDurationMs": 1317
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product-category/table-decor",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 644,
+        "domContentLoadedMs": 1280,
+        "loadTimeMs": 1342,
+        "domElementCount": 1461,
+        "scriptCount": 47,
+        "stylesheetCount": 9,
+        "imageCount": 34,
+        "totalDurationMs": 1351
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product-category/uncategorized",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 556,
+        "domContentLoadedMs": 1139,
+        "loadTimeMs": 1174,
+        "domElementCount": 801,
+        "scriptCount": 34,
+        "stylesheetCount": 9,
+        "imageCount": 21,
+        "totalDurationMs": 1181
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product-category/wall-clocks",
+      "status": 200,
+      "performanceScore": 75,
+      "metrics": {
+        "ttfbMs": 697,
+        "domContentLoadedMs": 1477,
+        "loadTimeMs": 1547,
+        "domElementCount": 1673,
+        "scriptCount": 47,
+        "stylesheetCount": 9,
+        "imageCount": 39,
+        "totalDurationMs": 1555
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product-category/wall-frames",
+      "status": 200,
+      "performanceScore": 80,
+      "metrics": {
+        "ttfbMs": 750,
+        "domContentLoadedMs": 1394,
+        "loadTimeMs": 1473,
+        "domElementCount": 2264,
+        "scriptCount": 47,
+        "stylesheetCount": 9,
+        "imageCount": 52,
+        "totalDurationMs": 1482
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product-category/wall-mirrors",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 626,
+        "domContentLoadedMs": 1249,
+        "loadTimeMs": 1313,
+        "domElementCount": 880,
+        "scriptCount": 47,
+        "stylesheetCount": 9,
+        "imageCount": 22,
+        "totalDurationMs": 1319
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product-tag/backlit-wall-art",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 567,
+        "domContentLoadedMs": 1144,
+        "loadTimeMs": 1209,
+        "domElementCount": 1184,
+        "scriptCount": 47,
+        "stylesheetCount": 9,
+        "imageCount": 28,
+        "totalDurationMs": 1214
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product-tag/indian-traditional-art",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 581,
+        "domContentLoadedMs": 1192,
+        "loadTimeMs": 1241,
+        "domElementCount": 1142,
+        "scriptCount": 47,
+        "stylesheetCount": 9,
+        "imageCount": 27,
+        "totalDurationMs": 1247
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product-tag/key-hanger",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 641,
+        "domContentLoadedMs": 1248,
+        "loadTimeMs": 1311,
+        "domElementCount": 1348,
+        "scriptCount": 47,
+        "stylesheetCount": 9,
+        "imageCount": 32,
+        "totalDurationMs": 1319
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product-tag/religious-art",
+      "status": 200,
+      "performanceScore": 80,
+      "metrics": {
+        "ttfbMs": 645,
+        "domContentLoadedMs": 1330,
+        "loadTimeMs": 1414,
+        "domElementCount": 1536,
+        "scriptCount": 47,
+        "stylesheetCount": 9,
+        "imageCount": 36,
+        "totalDurationMs": 1421
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product-tag/wall-clocks",
+      "status": 200,
+      "performanceScore": 80,
+      "metrics": {
+        "ttfbMs": 705,
+        "domContentLoadedMs": 1322,
+        "loadTimeMs": 1399,
+        "domElementCount": 1668,
+        "scriptCount": 47,
+        "stylesheetCount": 9,
+        "imageCount": 39,
+        "totalDurationMs": 1406
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product-tag/wall-frames",
+      "status": 200,
+      "performanceScore": 75,
+      "metrics": {
+        "ttfbMs": 780,
+        "domContentLoadedMs": 1497,
+        "loadTimeMs": 1578,
+        "domElementCount": 2213,
+        "scriptCount": 47,
+        "stylesheetCount": 9,
+        "imageCount": 51,
+        "totalDurationMs": 1585
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product-tag/wall-mirrors",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 641,
+        "domContentLoadedMs": 1278,
+        "loadTimeMs": 1324,
+        "domElementCount": 875,
+        "scriptCount": 47,
+        "stylesheetCount": 9,
+        "imageCount": 22,
+        "totalDurationMs": 1332
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/4-bird-branch",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 585,
+        "domContentLoadedMs": 1377,
+        "loadTimeMs": 1669,
+        "domElementCount": 1182,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1676
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/4ft-peacock",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 617,
+        "domContentLoadedMs": 1292,
+        "loadTimeMs": 1562,
+        "domElementCount": 1181,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1569
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/5-sardar-sitting-frame",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 713,
+        "domContentLoadedMs": 1342,
+        "loadTimeMs": 1620,
+        "domElementCount": 1180,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1629
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/6-bird",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 672,
+        "domContentLoadedMs": 1354,
+        "loadTimeMs": 1624,
+        "domElementCount": 1178,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1633
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/6ft-peacock",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 743,
+        "domContentLoadedMs": 1402,
+        "loadTimeMs": 1522,
+        "domElementCount": 1181,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1530
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/acid-nano-tree",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 695,
+        "domContentLoadedMs": 1285,
+        "loadTimeMs": 1611,
+        "domElementCount": 1178,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1619
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/blue-bike-clock",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 667,
+        "domContentLoadedMs": 1304,
+        "loadTimeMs": 1587,
+        "domElementCount": 1181,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1595
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/blue-bird-tree",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 710,
+        "domContentLoadedMs": 1390,
+        "loadTimeMs": 1677,
+        "domElementCount": 1181,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1688
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/blue-golden-verticle-clock",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 704,
+        "domContentLoadedMs": 1295,
+        "loadTimeMs": 1567,
+        "domElementCount": 1178,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1575
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/blue-owl",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 598,
+        "domContentLoadedMs": 1527,
+        "loadTimeMs": 1678,
+        "domElementCount": 1184,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1689
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/branch-leaf-clock",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 622,
+        "domContentLoadedMs": 1257,
+        "loadTimeMs": 1521,
+        "domElementCount": 1184,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1532
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/brown-bird-tree",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 570,
+        "domContentLoadedMs": 1132,
+        "loadTimeMs": 1226,
+        "domElementCount": 1183,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1232
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/brown-tree-clock",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 579,
+        "domContentLoadedMs": 1126,
+        "loadTimeMs": 1393,
+        "domElementCount": 1178,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1399
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/budha-tree",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 592,
+        "domContentLoadedMs": 1302,
+        "loadTimeMs": 1606,
+        "domElementCount": 1179,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1612
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/budha-tree-key-hanger",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 643,
+        "domContentLoadedMs": 1250,
+        "loadTimeMs": 1358,
+        "domElementCount": 1179,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1366
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/butterfly-ring",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 608,
+        "domContentLoadedMs": 1318,
+        "loadTimeMs": 1616,
+        "domElementCount": 1178,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1628
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/camel-key-hanger",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 614,
+        "domContentLoadedMs": 1331,
+        "loadTimeMs": 1439,
+        "domElementCount": 1176,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1450
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/circle-doll-s-3",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 550,
+        "domContentLoadedMs": 1148,
+        "loadTimeMs": 1438,
+        "domElementCount": 1187,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1444
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/cycle-clock",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 636,
+        "domContentLoadedMs": 1278,
+        "loadTimeMs": 1566,
+        "domElementCount": 1179,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1573
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/dancing-2-lady-key-hanger",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 593,
+        "domContentLoadedMs": 1215,
+        "loadTimeMs": 1494,
+        "domElementCount": 1176,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1500
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/deer-tree",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 623,
+        "domContentLoadedMs": 1239,
+        "loadTimeMs": 1519,
+        "domElementCount": 1176,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1526
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/dholak-ganesha",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 742,
+        "domContentLoadedMs": 1510,
+        "loadTimeMs": 1933,
+        "domElementCount": 1176,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1941
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/double-half-chand-circle-leaf",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 675,
+        "domContentLoadedMs": 1529,
+        "loadTimeMs": 1830,
+        "domElementCount": 1184,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1846
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/double-peacock-in-ring",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 558,
+        "domContentLoadedMs": 1882,
+        "loadTimeMs": 2162,
+        "domElementCount": 1186,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 2167
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/ganesh-key-hanger",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 586,
+        "domContentLoadedMs": 1244,
+        "loadTimeMs": 1976,
+        "domElementCount": 1178,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1983
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/golden-branch-leaf",
+      "status": 200,
+      "performanceScore": 60,
+      "metrics": {
+        "ttfbMs": 609,
+        "domContentLoadedMs": 4805,
+        "loadTimeMs": 5118,
+        "domElementCount": 1180,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 5121
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/golden-circle-on-wooden-base",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 591,
+        "domContentLoadedMs": 2459,
+        "loadTimeMs": 2652,
+        "domElementCount": 1230,
+        "scriptCount": 49,
+        "stylesheetCount": 11,
+        "imageCount": 37,
+        "totalDurationMs": 2659
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/golden-leaf-ring",
+      "status": 200,
+      "performanceScore": 75,
+      "metrics": {
+        "ttfbMs": 1050,
+        "domContentLoadedMs": 1778,
+        "loadTimeMs": 2599,
+        "domElementCount": 1180,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 2796
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/golden-mirror-s-3",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 577,
+        "domContentLoadedMs": 1474,
+        "loadTimeMs": 1851,
+        "domElementCount": 997,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 24,
+        "totalDurationMs": 1865
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/golden-suraj-ghoda",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 576,
+        "domContentLoadedMs": 1831,
+        "loadTimeMs": 2226,
+        "domElementCount": 1182,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 2237
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/guitar-key-hanger",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 545,
+        "domContentLoadedMs": 1134,
+        "loadTimeMs": 2029,
+        "domElementCount": 1176,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 2045
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/guitar-men-key-hanger",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 559,
+        "domContentLoadedMs": 1283,
+        "loadTimeMs": 1569,
+        "domElementCount": 1176,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1580
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/half-chand-zingo-leaf-wall-art",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 536,
+        "domContentLoadedMs": 1327,
+        "loadTimeMs": 1680,
+        "domElementCount": 1176,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1688
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/half-circle-tower-leaf-clock",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 643,
+        "domContentLoadedMs": 1427,
+        "loadTimeMs": 1715,
+        "domElementCount": 1182,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1722
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/half-cut-clock-rose-gold",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 619,
+        "domContentLoadedMs": 1900,
+        "loadTimeMs": 2246,
+        "domElementCount": 1178,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 2256
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/half-cut-table-clock-golden",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 579,
+        "domContentLoadedMs": 1293,
+        "loadTimeMs": 1575,
+        "domElementCount": 1189,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1588
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/high-roman-clock",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 627,
+        "domContentLoadedMs": 1301,
+        "loadTimeMs": 1580,
+        "domElementCount": 1180,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1587
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/horse-bottle-stand",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 521,
+        "domContentLoadedMs": 1210,
+        "loadTimeMs": 1371,
+        "domElementCount": 1180,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1378
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/krishna-har",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 549,
+        "domContentLoadedMs": 1122,
+        "loadTimeMs": 1391,
+        "domElementCount": 1176,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1403
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/large-cutting-ganesha",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 556,
+        "domContentLoadedMs": 1173,
+        "loadTimeMs": 1478,
+        "domElementCount": 1178,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1490
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/leaf-musician",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 575,
+        "domContentLoadedMs": 1177,
+        "loadTimeMs": 1454,
+        "domElementCount": 1178,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1468
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/leaf-tower-clock",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 583,
+        "domContentLoadedMs": 1306,
+        "loadTimeMs": 1573,
+        "domElementCount": 1182,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1583
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/map",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 544,
+        "domContentLoadedMs": 1148,
+        "loadTimeMs": 1438,
+        "domElementCount": 1180,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1449
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/medium-ganesha",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 590,
+        "domContentLoadedMs": 1276,
+        "loadTimeMs": 1384,
+        "domElementCount": 1180,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1399
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/multi-acid-leaf-white-number-clock",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 558,
+        "domContentLoadedMs": 1166,
+        "loadTimeMs": 1445,
+        "domElementCount": 1180,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1455
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/multi-color-scooter-key-hanger",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 519,
+        "domContentLoadedMs": 1144,
+        "loadTimeMs": 1446,
+        "domElementCount": 1178,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1457
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/multicolor-dome",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 522,
+        "domContentLoadedMs": 1099,
+        "loadTimeMs": 1388,
+        "domElementCount": 1178,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1398
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/multicolor-moon-dome",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 516,
+        "domContentLoadedMs": 1134,
+        "loadTimeMs": 1489,
+        "domElementCount": 1184,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1500
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/musician-ganesha-s-2",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 555,
+        "domContentLoadedMs": 1222,
+        "loadTimeMs": 1511,
+        "domElementCount": 1189,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1524
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/namste-door-hanger",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 540,
+        "domContentLoadedMs": 1139,
+        "loadTimeMs": 1399,
+        "domElementCount": 1178,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1408
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/new-verticle-clock",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 534,
+        "domContentLoadedMs": 1053,
+        "loadTimeMs": 1315,
+        "domElementCount": 1180,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1322
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/number-clock",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 530,
+        "domContentLoadedMs": 1128,
+        "loadTimeMs": 1434,
+        "domElementCount": 1178,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1440
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/om-circle",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 510,
+        "domContentLoadedMs": 1059,
+        "loadTimeMs": 1326,
+        "domElementCount": 1186,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1334
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/owl-key-hanger",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 804,
+        "domContentLoadedMs": 1452,
+        "loadTimeMs": 1748,
+        "domElementCount": 1176,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1757
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/peacock-in-ring",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 596,
+        "domContentLoadedMs": 1351,
+        "loadTimeMs": 1647,
+        "domElementCount": 1202,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 29,
+        "totalDurationMs": 1659
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/plate-cycle-key-hanger",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 617,
+        "domContentLoadedMs": 1291,
+        "loadTimeMs": 1559,
+        "domElementCount": 1176,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1567
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/pyano-man-key-hanger",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 572,
+        "domContentLoadedMs": 1239,
+        "loadTimeMs": 1509,
+        "domElementCount": 1178,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1516
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/radha-krishna-under-tree",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 573,
+        "domContentLoadedMs": 1180,
+        "loadTimeMs": 1468,
+        "domElementCount": 1178,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1474
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/radha-krishna-under-tree-2",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 572,
+        "domContentLoadedMs": 1218,
+        "loadTimeMs": 1373,
+        "domElementCount": 1178,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1382
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/rutic-color-bike-big",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 639,
+        "domContentLoadedMs": 1226,
+        "loadTimeMs": 1516,
+        "domElementCount": 1181,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1525
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/sardar-dancing-in-frame",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 530,
+        "domContentLoadedMs": 1177,
+        "loadTimeMs": 1277,
+        "domElementCount": 1180,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1284
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/shri-nath",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 534,
+        "domContentLoadedMs": 1172,
+        "loadTimeMs": 1285,
+        "domElementCount": 1178,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1295
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/silver-flower-ganesha",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 504,
+        "domContentLoadedMs": 1105,
+        "loadTimeMs": 1386,
+        "domElementCount": 1180,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1393
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/single-lady-frame",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 508,
+        "domContentLoadedMs": 1133,
+        "loadTimeMs": 1247,
+        "domElementCount": 1180,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1255
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/sitting-doll-in-jhula",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 532,
+        "domContentLoadedMs": 1148,
+        "loadTimeMs": 1440,
+        "domElementCount": 1187,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1447
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/small-ganesha",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 541,
+        "domContentLoadedMs": 1232,
+        "loadTimeMs": 1365,
+        "domElementCount": 1180,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1376
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/standing-3-musician-frame",
+      "status": 200,
+      "performanceScore": 75,
+      "metrics": {
+        "ttfbMs": 696,
+        "domContentLoadedMs": 4079,
+        "loadTimeMs": 4344,
+        "domElementCount": 1182,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 4353
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/standing-guitar-ganesha",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 687,
+        "domContentLoadedMs": 1512,
+        "loadTimeMs": 1807,
+        "domElementCount": 1181,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1818
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/stool-set-5",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 650,
+        "domContentLoadedMs": 1336,
+        "loadTimeMs": 1627,
+        "domElementCount": 1180,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1641
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/tabla-ganesha",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 612,
+        "domContentLoadedMs": 1224,
+        "loadTimeMs": 1521,
+        "domElementCount": 1178,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1532
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/tree-key-hanger",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 583,
+        "domContentLoadedMs": 1217,
+        "loadTimeMs": 1528,
+        "domElementCount": 1176,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1543
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/umberlla",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 597,
+        "domContentLoadedMs": 1254,
+        "loadTimeMs": 1543,
+        "domElementCount": 1178,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1553
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/usa-big-bike",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 564,
+        "domContentLoadedMs": 1204,
+        "loadTimeMs": 1484,
+        "domElementCount": 1181,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1496
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/usa-bike-clock",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 594,
+        "domContentLoadedMs": 1205,
+        "loadTimeMs": 1487,
+        "domElementCount": 1181,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1502
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/v-shape-cycle-pen-stand",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 657,
+        "domContentLoadedMs": 1356,
+        "loadTimeMs": 1643,
+        "domElementCount": 1182,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1652
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/v-shape-jhula-doll-hanging",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 587,
+        "domContentLoadedMs": 1198,
+        "loadTimeMs": 1484,
+        "domElementCount": 1185,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1493
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/welcome-door-hanger",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 576,
+        "domContentLoadedMs": 1206,
+        "loadTimeMs": 1332,
+        "domElementCount": 1178,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1338
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/wire-round-clock",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 650,
+        "domContentLoadedMs": 1291,
+        "loadTimeMs": 1593,
+        "domElementCount": 1180,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1602
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/yellow-ganesha-diya",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 693,
+        "domContentLoadedMs": 1361,
+        "loadTimeMs": 1635,
+        "domElementCount": 1185,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1645
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/product/yoa-tree",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 595,
+        "domContentLoadedMs": 1219,
+        "loadTimeMs": 1504,
+        "domElementCount": 1184,
+        "scriptCount": 48,
+        "stylesheetCount": 11,
+        "imageCount": 28,
+        "totalDurationMs": 1511
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/robot-wars-now-closed",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 521,
+        "domContentLoadedMs": 1162,
+        "loadTimeMs": 1221,
+        "domElementCount": 858,
+        "scriptCount": 35,
+        "stylesheetCount": 9,
+        "imageCount": 24,
+        "totalDurationMs": 1237
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/robot-wars-now-closed-post-with-audio-2",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 539,
+        "domContentLoadedMs": 1357,
+        "loadTimeMs": 1473,
+        "domElementCount": 851,
+        "scriptCount": 35,
+        "stylesheetCount": 9,
+        "imageCount": 22,
+        "totalDurationMs": 1485
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/robot-wars-now-closed-post-with-gallery",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 578,
+        "domContentLoadedMs": 1307,
+        "loadTimeMs": 1385,
+        "domElementCount": 924,
+        "scriptCount": 36,
+        "stylesheetCount": 9,
+        "imageCount": 28,
+        "totalDurationMs": 1393
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/robot-wars-now-closed-post-with-video",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 530,
+        "domContentLoadedMs": 1163,
+        "loadTimeMs": 1809,
+        "domElementCount": 852,
+        "scriptCount": 35,
+        "stylesheetCount": 9,
+        "imageCount": 22,
+        "totalDurationMs": 1815
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/shop",
+      "status": 200,
+      "performanceScore": 100,
+      "metrics": {
+        "ttfbMs": 455,
+        "domContentLoadedMs": 1002,
+        "loadTimeMs": 1041,
+        "domElementCount": 694,
+        "scriptCount": 34,
+        "stylesheetCount": 9,
+        "imageCount": 16,
+        "totalDurationMs": 1053
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/shop-2",
+      "status": 200,
+      "performanceScore": 75,
+      "metrics": {
+        "ttfbMs": 690,
+        "domContentLoadedMs": 1644,
+        "loadTimeMs": 1790,
+        "domElementCount": 3016,
+        "scriptCount": 48,
+        "stylesheetCount": 9,
+        "imageCount": 69,
+        "totalDurationMs": 1796
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/spacex-falcon-explodes-after-landing-2",
+      "status": 200,
+      "performanceScore": 95,
+      "metrics": {
+        "ttfbMs": 500,
+        "domContentLoadedMs": 1081,
+        "loadTimeMs": 1116,
+        "domElementCount": 840,
+        "scriptCount": 35,
+        "stylesheetCount": 9,
+        "imageCount": 23,
+        "totalDurationMs": 1124
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/store-directory",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 542,
+        "domContentLoadedMs": 1776,
+        "loadTimeMs": 1838,
+        "domElementCount": 720,
+        "scriptCount": 34,
+        "stylesheetCount": 9,
+        "imageCount": 16,
+        "totalDurationMs": 1845
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/tag/amazon-like",
+      "status": 200,
+      "performanceScore": 95,
+      "metrics": {
+        "ttfbMs": 495,
+        "domContentLoadedMs": 1235,
+        "loadTimeMs": 1383,
+        "domElementCount": 972,
+        "scriptCount": 35,
+        "stylesheetCount": 9,
+        "imageCount": 28,
+        "totalDurationMs": 1392
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/tag/awesome",
+      "status": 200,
+      "performanceScore": 95,
+      "metrics": {
+        "ttfbMs": 496,
+        "domContentLoadedMs": 1144,
+        "loadTimeMs": 1301,
+        "domElementCount": 972,
+        "scriptCount": 35,
+        "stylesheetCount": 9,
+        "imageCount": 28,
+        "totalDurationMs": 1308
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/tag/bootstrap",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 618,
+        "domContentLoadedMs": 1289,
+        "loadTimeMs": 1627,
+        "domElementCount": 972,
+        "scriptCount": 35,
+        "stylesheetCount": 9,
+        "imageCount": 28,
+        "totalDurationMs": 1633
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/tag/buy-it",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 600,
+        "domContentLoadedMs": 1665,
+        "loadTimeMs": 1796,
+        "domElementCount": 972,
+        "scriptCount": 35,
+        "stylesheetCount": 9,
+        "imageCount": 28,
+        "totalDurationMs": 1805
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/tag/clean-design",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 543,
+        "domContentLoadedMs": 1427,
+        "loadTimeMs": 1577,
+        "domElementCount": 972,
+        "scriptCount": 35,
+        "stylesheetCount": 9,
+        "imageCount": 28,
+        "totalDurationMs": 1598
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/tag/electronics",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 522,
+        "domContentLoadedMs": 1295,
+        "loadTimeMs": 1350,
+        "domElementCount": 832,
+        "scriptCount": 35,
+        "stylesheetCount": 9,
+        "imageCount": 24,
+        "totalDurationMs": 1365
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/tag/theme",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 527,
+        "domContentLoadedMs": 1261,
+        "loadTimeMs": 1532,
+        "domElementCount": 972,
+        "scriptCount": 35,
+        "stylesheetCount": 9,
+        "imageCount": 28,
+        "totalDurationMs": 1544
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/tag/video-post-format",
+      "status": 200,
+      "performanceScore": 95,
+      "metrics": {
+        "ttfbMs": 536,
+        "domContentLoadedMs": 1146,
+        "loadTimeMs": 1342,
+        "domElementCount": 788,
+        "scriptCount": 34,
+        "stylesheetCount": 9,
+        "imageCount": 21,
+        "totalDurationMs": 1349
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/tag/woocommerce",
+      "status": 200,
+      "performanceScore": 85,
+      "metrics": {
+        "ttfbMs": 606,
+        "domContentLoadedMs": 1512,
+        "loadTimeMs": 1690,
+        "domElementCount": 972,
+        "scriptCount": 35,
+        "stylesheetCount": 9,
+        "imageCount": 28,
+        "totalDurationMs": 1697
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/tag/wordpress",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 535,
+        "domContentLoadedMs": 1305,
+        "loadTimeMs": 1454,
+        "domElementCount": 972,
+        "scriptCount": 35,
+        "stylesheetCount": 9,
+        "imageCount": 28,
+        "totalDurationMs": 1461
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/terms-and-conditions",
+      "status": 200,
+      "performanceScore": 100,
+      "metrics": {
+        "ttfbMs": 483,
+        "domContentLoadedMs": 1205,
+        "loadTimeMs": 1235,
+        "domElementCount": 763,
+        "scriptCount": 35,
+        "stylesheetCount": 10,
+        "imageCount": 16,
+        "totalDurationMs": 1248
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/the-first-flowers-in-space",
+      "status": 200,
+      "performanceScore": 90,
+      "metrics": {
+        "ttfbMs": 531,
+        "domContentLoadedMs": 1061,
+        "loadTimeMs": 1090,
+        "domElementCount": 841,
+        "scriptCount": 35,
+        "stylesheetCount": 9,
+        "imageCount": 23,
+        "totalDurationMs": 1097
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/track-your-order",
+      "status": 200,
+      "performanceScore": 95,
+      "metrics": {
+        "ttfbMs": 556,
+        "domContentLoadedMs": 1115,
+        "loadTimeMs": 1151,
+        "domElementCount": 708,
+        "scriptCount": 34,
+        "stylesheetCount": 9,
+        "imageCount": 16,
+        "totalDurationMs": 1156
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    },
+    {
+      "url": "https://karigar.click/wishlist",
+      "status": 200,
+      "performanceScore": 95,
+      "metrics": {
+        "ttfbMs": 698,
+        "domContentLoadedMs": 1373,
+        "loadTimeMs": 1422,
+        "domElementCount": 723,
+        "scriptCount": 38,
+        "stylesheetCount": 9,
+        "imageCount": 16,
+        "totalDurationMs": 1430
+      },
+      "coreWebVitals": {
+        "lcp": {
+          "status": "N/A",
+          "reason": "LCP (Largest Contentful Paint) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        },
+        "cls": {
+          "status": "N/A",
+          "reason": "CLS (Cumulative Layout Shift) is not measurable in a headless Playwright environment",
+          "unit": "score"
+        },
+        "fid": {
+          "status": "N/A",
+          "reason": "FID (First Input Delay) is not measurable in a headless Playwright environment",
+          "unit": "ms"
+        }
+      }
+    }
+  ]
+}
